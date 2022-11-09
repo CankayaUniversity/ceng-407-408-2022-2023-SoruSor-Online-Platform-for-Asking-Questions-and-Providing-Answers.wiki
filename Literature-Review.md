@@ -39,3 +39,16 @@ There is also a artificial intelligence/machine learning system on SoruSor that 
 
 
 # 5. _REFERENCES_
+[1]Kelly Reynolds,April Kontostathis,Lynne Edwards. Using Machine Learning to Detect Cyberbullying: 2011 10th International Conference on Machine Learning and Applications and Workshops. Honolulu, HI, USA, 18-21 December 2011.
+
+[2]Sara Owsley Sood, Elizabeth F. Churchill, Judd Antin.Automatic identification of personal insults on social news sites: Journal of the American Society for Information Science and Technology, February 2012.
+
+[3]Sasha Sax. Flame Wars: Automatic Insult Detection.
+
+[4]Sruthi Chiramel, Doina Logofătu, Gheorghe Goldenthal. Detection of social media platform insults using Natural language processing and comparative study of machine learning algorithms. 2020 24th International Conference on System Theory, Control and Computing (ICSTCC). Sinaia, Romania, 08-10 October 2020.
+
+[5]Tianyong Hao, Feifei Xu, Jingsheng Lei, Liu Wenyin, Qing Li.Toward Automatic Answers in User-Interactive Question Answering Systems.International Journal of Software Science and Computational Intelligence (IJSSCI), October 2011.
+
+[6]Dawei Hu,Shenhua GU,Shitong Wang,Liu Wenyin,Enhong Chen. Question recommendation for user-interactive question answering systems. Proceedings of the 2nd international conference on Ubiquitous information management and communication, January 2008
+
+[7] Quora Website: https://www.quora.com/ . Active since "June 2009".
