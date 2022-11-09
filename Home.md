@@ -4,5 +4,5 @@ Welcome to the ceng-407-408-2022-2023-SoruSor-Online-Platform-for-Asking-Questio
 # Team Members
 * [Ahmet Berkay ÇONA ](https://github.com/berkaycona)201811021
 * [Mert Alkın DEDE](https://github.com/M-Alkin) 201811407
-* 
-* 
+* [İrem AKGÜL](https://github.com/iremakgul) 201911400
+* [Doğa YILDIZ](https://github.com/dogayildz) 201811067
