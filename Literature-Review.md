@@ -19,3 +19,23 @@ A system of upvotes and downvotes is also present here. The more upvotes you rec
 There is also a artificial intelligence/machine learning system on SoruSor that ensures that there are not any harmful, violent comments/answers.
 
 # 2. _MACHINE LEARNING_
+
+
+
+
+
+
+
+
+
+
+
+
+
+# 5. _CONCLUSION_
+
+
+
+
+
+# 5. _REFERENCES_
