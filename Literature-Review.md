@@ -11,3 +11,5 @@ There are currently several online communities where members may share comments,
 
 It has lots of benefits, on SoruSor, there is no scarcity of subjects at all. You may look for questions and answers depending on the themes you've chosen, and they'll appear in your feed. Science, math, philosophy, cinema, photography, mobile applications, baking, creative writing, and many more subjects are covered. The majority of the information on the website/app is quite educational and beneficial, and it was donated by individuals from all over the world. Some of the questions are factual, while others call for an expert's opinion or relate to personal experiences. On this thread, people talk about their own experiences, both positive and negative. It truly provides you a fresh viewpoint on a number of issues.
 A system of upvotes and downvotes is also present here. The more upvotes you receive, the better your response is.
+
+There is also a artificial intelligence/machine learning system on SoruSor that ensures that there are not any harmful, violent comments/answers.
