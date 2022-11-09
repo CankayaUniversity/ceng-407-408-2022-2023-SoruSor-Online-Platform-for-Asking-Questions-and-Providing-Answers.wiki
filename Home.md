@@ -7,4 +7,4 @@ Welcome to the ceng-407-408-2022-2023-SoruSor-Online-Platform-for-Asking-Questio
 * [İrem AKGÜL](https://github.com/iremakgul) 201911400
 * [Doğa YILDIZ](https://github.com/dogayildz) 201811067
 # Contents
-* [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-SoruSor-Online-Platform-for-Asking-Questions-and-Providing-Answers/files/9973078/Work_Plan.xlsx)
+* 
