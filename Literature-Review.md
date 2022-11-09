@@ -1,8 +1,12 @@
 # _ABSTRACT_
+[ENG]
 It is a known fact that not everyone has the same ability to search for information from google. Some people can find information quickly and accurately, while others may not.
 With this website, our aim is to convey the right information and the opinions of the people on the issues that do not require the right information, to the person asking the question in the fastest way possible.
 Even though there are already some such sites for foreigners, this is unfortunately not the case for Turkey. Although there are some competing sites like kızlarsoruyor.com, in our opinion, the user interfaces of these sites are not sufficient and cannot provide the desired information comfortably and professionally.
 On the other hand, our website SoruSor, aims to serve on this purpose with a nice user interface and accurate sources of information mostly based on user votes, opinions of experts or people who have thoughts on a subject with using a technology that is anti-insulting, understanding the main idea and preventing offensive, violent elements . 
+
+[TR]
+Herkesin google'dan bilgi arama yeteneğinin aynı olmadığı bilinen bir gerçektir. Bazı insanlar bilgiyi hızlı ve doğru bir şekilde bulabilirken bazıları bulamayabilir. Bu web sitesi ile amacımız, doğru bilgiyi ve doğru bilgi gerektirmeyen konularda kişilerin görüşlerini, soruyu soran kişiye en hızlı şekilde iletmektir. Halihazırda yabancılar için bu tür siteler olsa da Türkiye için durum ne yazık ki böyle değil. Kızlarsoruyor.com gibi rakip siteler olsa da bize göre bu sitelerin kullanıcı arayüzleri yeterli değil ve istenilen bilgiyi rahat ve profesyonel bir şekilde sağlayamıyor.Öte yandan soruSor sitemiz ise, güzel bir kullanıcı arayüzü ve çoğunlukla kullanıcı oylarına, Hakareti engelleyen, ana fikri anlayan ve saldırgan tutum , şiddet içeren unsurları önleyen bir teknoloji kullanarak bir konu hakkında uzman veya fikir sahibi kişilerin görüşlerine ya da bir konu hakkında fikri olan kişilere dayalı doğru bilgi kaynakları ile bu amaca hizmet etmeyi amaç edinmiştir. 
 
 # 1. _INTRODUCTION_
 Due to the vast quantity of information that is currently available online, the Web is gradually turning into a great resource for answers to a variety of inquiries that are not related to any one subject. As already noted, individuals regularly utilize search engines like Google to locate the information they need online. However, in many instances, the accuracy and relevance of their provided findings are still unsatisfactory.
