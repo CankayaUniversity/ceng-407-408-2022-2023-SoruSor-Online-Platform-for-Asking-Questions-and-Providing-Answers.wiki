@@ -32,7 +32,7 @@ There is also a artificial intelligence/machine learning system on SoruSor that 
 
 
 
-# 6. _CONCLUSION_
+# 5. _CONCLUSION_
 In this article, we examined our website SoruSor which users can post questions and receive answers. SoruSor brings people together to exchange information, wisdom, and experiences.
 
 It has a variety of features that elevate it beyond other business research platforms. It's a terrific method to learn what others in your sector are thinking, to start. Second, SoruSor provides a current overview of the most recent developments in your sector. Finally, you may find the best queries to ask your clients or consumers by using SoruSor's Question Database. It also filters the insulting, harmful comments, questions and answers using the modern techniques of machine learning.
@@ -42,7 +42,7 @@ Overall, SoruSor is a great resource for both customers and businesses. It's a f
 
 
 
-# 5. _REFERENCES_
+# 6. _REFERENCES_
 [1]Kelly Reynolds,April Kontostathis,Lynne Edwards. Using Machine Learning to Detect Cyberbullying: 2011 10th International Conference on Machine Learning and Applications and Workshops. Honolulu, HI, USA, 18-21 December 2011.
 
 [2]Sara Owsley Sood, Elizabeth F. Churchill, Judd Antin.Automatic identification of personal insults on social news sites: Journal of the American Society for Information Science and Technology, February 2012.
