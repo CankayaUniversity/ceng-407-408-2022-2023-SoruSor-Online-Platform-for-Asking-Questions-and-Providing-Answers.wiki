@@ -96,6 +96,9 @@ ExpressJS has the following advantages:
 •	It is a simple task to serve static files and resources from one's application.
 •	Allows the creation of RESTful API servers.
 •	Simple integration with databases  MongoDB.
+
+
+
 3.MongoDB 
    MongoDB is an open-source document database that provides app data consistency and is built with scalability and developer flexibility in imagination. MongoDB bridges the gap between fast and scalable key-value stores and relational databases with rich functionality. It is an a kind of NO-SQL database store in which the data is stored as key pair values rather than in a grid of rows and columns.
 Advantages of MongoDB
@@ -111,6 +114,9 @@ Disadvantages of MongoDB
 •	Less flexibility in query execution.
 •	There is no transactional support.
 •	At the moment, Map/Reduce (for example, to perform aggregations/data analysis) is not lightning fast.
+
+
+
 4.NodeJS
 Node.js is a JavaScript runtime environment for back-end application development (via Express).
 Node.js is a JavaScript runtime environment for back-end application development (via Express).
