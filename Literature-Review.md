@@ -26,12 +26,19 @@ Machine learning is a fantastic solution because it is adaptable in situations w
 Artificial intelligence is said to include machine learning. An "intelligent" computer completes tasks independently and thinks like a human. Using a neural network, a collection of algorithms based on the human brain, is one method of teaching a computer to think like a person.
 
 There are several application areas for machine learning, and more are continually being added. The following are some of the most significant advantages that companies have achieved through machine learning projects:
+
 Finding the solutions: Both organized and unstructured data may be used by machine learning to find patterns and understand the narratives they contain.
+
 Improving data integrity: Machine learning, which excels at data mining, may take it a step further and continuously enhance its features.
+
 Increasing consumer satisfaction: Chatbots, voice virtual assistants, adaptive interfaces, and material that is more relevant to the user are a few examples of how machine learning may enhance the user experience.
+
 Risk reduction: Machine learning keeps up with the continually evolving fraud strategies. To detect fraud efforts early on, machine learning tracks and identifies new trends.
+
 Predicting customer behaviour: In order to provide the greatest possible client experience, machine learning helps you to study customer-related data and improve product suggestions.
+
 Reducing costs: Process automation using machine learning frees up time and resources so that your team can concentrate on the important things.
+
 
 Machine learning uses comparable techniques to data mining and predictive modeling. To find patterns and modify program behaviors, both require data searching. Machine learning is well known to many thanks to online shopping and the advertising that follows each customer's purchase. This is so that online ad distribution may be personalized almost instantly by recommendation engines using machine learning. In addition to tailored marketing, additional typical machine learning use cases include news feed creation, fraud detection, spam filtering, network security threat identification, and threat detection.
 Spam filters were created by email providers to block invasive and unwelcome marketing emails before they reach the inbox. Approximately 80% of emails sent online each day are spam, according to estimates. Email providers help consumers save time and avoid falling victim to fraud by keeping their inboxes free of spam thanks to the spam filter they provide.
