@@ -75,6 +75,8 @@ It has a variety of features that elevate it beyond other business research plat
 
 Overall, SoruSor is a great resource for both customers and businesses. It's a fantastic approach to keep one step ahead of the competition and the most recent market trends. It's worth checking out SoruSor if you're searching for a tool to help you investigate every facet of your organization.
 
+As mentioned, there are several websites in Turkey that are similar to our site, but not quite same. They mainly focus on the forum side of the website such as DonanimHaber, EkşiSözlük. In addition, there is a website called KizlarSoruyor.com in Turkey, however our work includes more accurate answers and more professional ideas/opinions and it is more comprehensive.
+
 
 
 
