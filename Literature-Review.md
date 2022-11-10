@@ -36,6 +36,24 @@ Spam filters examine pre-written statements using a variety of rules and standar
 
 
 
+Recent Natural Language Processing applications include the use of pattern recognition and machine learning methods. We have to deal with texts (or emails or other forms of messaging) every day that contain a range of insults and derogatory language. It would be helpful and could save its users time and effort if there was automatic intelligent software that could identify flames or other harsh words. Insensitive language can make fun of or criticize an individual or a group of individuals (attacks like racial, cultural, or ideological rants). The following list of offensive words falls under this category:
+
+Taunts: These words or phrases aim to make fun of or blame the reader as a whole.
+References to disabilities: These expressions criticize the reader for having a low IQ.
+Slaughterous language: These expressions aim to appeal to the reader's physical or sexual vices.
+Slurs: These words or phrases aim to offend a certain culture or ethnicity.
+These expressions often refer to anti-homosexual feelings.
+Racism: These words scare people based on their race or ethnicity.
+Extremism: These words attack certain religions or political ideas.
+There are also several additional types of flames, in which the flamer utilizes odd words or phrases to insult or humiliate the reader (this is not an assault) in ways like:
+Expressions that humiliate people, typically because they allude to pornographic or excretory material
+Disguise: Expressions whose sound or meaning are the same as a more aggressive phrase.
+There are five or six words that only have four letters, which are known as four-letter words.
+Provocative language: words or phrases that might incite rage or violence.
+Expressions that are taboo in a certain society or community. There are several idioms that are prohibited simply by virtue of what they mean, rather than because they include any specific taboo words.
+
+
+
 
 # 5. _CONCLUSION_
 In this article, we examined our website SoruSor which users can post questions and receive answers. SoruSor brings people together to exchange information, wisdom, and experiences.
