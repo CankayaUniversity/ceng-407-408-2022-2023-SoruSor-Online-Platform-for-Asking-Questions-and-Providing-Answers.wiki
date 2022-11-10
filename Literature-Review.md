@@ -74,27 +74,46 @@ It is a Javascript Library for building React JS user interfaces.
 React enables the development of complex applications that support the ability to load new data without refreshing the web page, enhancing app speed and allowing users a better user experience.
 This permits for better integration with other JavaScript frameworks and libraries.
     Advantages  of ReactJS
+
 •	Lightweight DOM for Enhanced Performance
+
 •	Simple Learning Curve
+
 •	JSX compatibility
+
 •	increased performance
+
 •	Support for Virtual DOM
+
 •	Data flow would be unidirectional.
+
 Restrictions of ReactJS
+
 •	In M-V-C, just one View layer is covered.
+
 •	A web-application requires extra tooling and external support to perform.
+
 2.	Express JS
 Express is a Node.js web application framework and a jet, unopinionated minimalist web framework. It includes multiple features that make developing web applications much simpler and quicker than it would be when only Node.js could be used.
 Express.js is started building with the Node.js middleware module connect, which implements its http module. 
-ExpressJS has the following advantages:
+
+ExpressJS  Advantages:
+
 •	Makes Node.js developing web applications jet fast and painless.
+
 •	Extremely simple to establish and customize.
+
 •	Allows you to establish application routes based on HTTP techniques and Web addresses.
+
 •	Includes various middleware modules that may be utilized to perform multiple routines on demand and
 •	response.
+
 •	Helps with error-handling procedures.
+
 •	It is a simple task to serve static files and resources from one's application.
+
 •	Allows the creation of RESTful API servers.
+
 •	Simple integration with databases  MongoDB.
 
 
