@@ -21,6 +21,11 @@ There is also a artificial intelligence/machine learning system on SoruSor that 
 # 2. _MACHINE LEARNING_
 
 
+A branch of artificial intelligence (AI) known as machine learning (ML) focuses on creating systems that learn from the data they consume or enhance performance. A broad phrase used to describe robots or systems that imitate human intellect is "artificial intelligence." Artificial intelligence and machine learning are frequently discussed in tandem.
+Machine learning uses comparable techniques to data mining and predictive modeling. To find patterns and modify program behaviors, both require data searching. Machine learning is well known to many thanks to online shopping and the advertising that follows each customer's purchase. This is so that online ad distribution may be personalized almost instantly by recommendation engines using machine learning. In addition to tailored marketing, additional typical machine learning use cases include news feed creation, fraud detection, spam filtering, network security threat identification, and threat detection.
+Spam filters were created by email providers to block invasive and unwelcome marketing emails before they reach the inbox. Approximately 80% of emails sent online each day are spam, according to estimates. Email providers help consumers save time and avoid falling victim to fraud by keeping their inboxes free of spam thanks to the spam filter they provide.
+In our project, spam filtering refers to the software used to screen queries and answers as they are sent to the server, find offensive words and phrases, and stop them from appearing on the site.
+Spam filters examine pre-written statements using a variety of rules and standards. For instance, spam filters look for terms like vulgarity and insults in your headlines and sentence content.
 
 
 
