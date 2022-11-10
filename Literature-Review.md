@@ -116,40 +116,60 @@ ExpressJS  Advantages:
 
 •	Simple integration with databases  MongoDB.
 
-
-
 3.MongoDB 
+
    MongoDB is an open-source document database that provides app data consistency and is built with scalability and developer flexibility in imagination. MongoDB bridges the gap between fast and scalable key-value stores and relational databases with rich functionality. It is an a kind of NO-SQL database store in which the data is stored as key pair values rather than in a grid of rows and columns.
+
 Advantages of MongoDB
+
 •	Clearly defined object structure.
+
 •	Joins that are simple.
+
 •	Deep queries are supported.
+
 •	Tuning is the process of fine-tuning something.
+
 •	Extremely scalable.
+
 •	There is no need for application object conversion or mapping.
+
 •	Internal memory is used to store the working set, allowing for faster data access.
+
 Disadvantages of MongoDB
+
 •	Massive amount of data.
+
 •	Less flexibility in query execution.
+
 •	There is no transactional support.
+
 •	At the moment, Map/Reduce (for example, to perform aggregations/data analysis) is not lightning fast.
 
-
-
 4.NodeJS
-Node.js is a JavaScript runtime environment for back-end application development (via Express).
+
 Node.js is a JavaScript runtime environment for back-end application development (via Express).
 It includes a number of features required for developing web applications, such as networking protocols like HTTP. It also supports the installation of third-party modules via npm, the node package manager. Node.js is an event-driven, asynchronous engine that allows the application to make a request and then continue working on other effective routines instead of trying to stall while waiting for a response.
 When the desired task is completed, the conclusions are returned via pushback functions, enabling parallel computing.
+
 Advantages of NodeJS 
+
 •	It is extremely fast.
+
 •	Open source and constantly growing.
-•	Supports the development of real-time applications.—
+
+•	Supports the development of real-time applications.
+
 •	Improves overall productivity.
-Disadvantages of NodeJS'
+
+Disadvantages of NodeJS
+
 •	Poor performance when performing CPU-intensive queries.
+
 •	Large-scale applications perform poorly.
+
 •	The NodeJS API has an inconsistency problem.
+
 •	Poor performance when using relational databases.
 
 
