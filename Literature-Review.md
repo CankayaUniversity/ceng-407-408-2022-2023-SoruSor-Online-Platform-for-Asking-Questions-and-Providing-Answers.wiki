@@ -85,6 +85,30 @@ Expressions that are taboo in a certain society or community. There are several 
 
 
 # 3. _WEB PROGRAMMING_
+It is the development of an application that operates over the Internet, i.e., websites.
+There are two types of web development:
+
+•	Frontend Programming
+
+•	Backend Programming
+
+
+1.Frontend Programming 
+
+The part of a website with which the user interacts directly is referred to as the front end. It is also known as the application's "client side."
+HTML, CSS, and JavaScript programming languages are used for front-end development. These programming languages are concerned with how the website appears to the user.
+
+HTML is an abbreviation for HyperText Markup Language. It is used to create the front end of web pages with markup language. Because it is used to create a website's structure, it functions as a skeleton.
+
+CSS is Cascading Style Sheets, or CSS, is a simple language designed to make the creation of web pages presentable easier. It is employed in the design of our website.
+
+JavaScript is a scripting language that is used to provide dynamic behavior to our website.
+
+Bootstrap is a collection of free and open-source tools for building responsive web apps and websites. It is the most widely used CSS framework for creating mobile-first, responsive websites. Nowadays, websites are optimized for all browsers (IE, Chrome, and Firefox).
+
+2.Backend Programming 
+The server side of a website is referred to as the backend. It is a section of the website that users cannot see or interact with. It is the part of the software that has no direct contact with the users. It is used to organize and store data.
+
 
 
 ## 3.1 _MERN STACK_
