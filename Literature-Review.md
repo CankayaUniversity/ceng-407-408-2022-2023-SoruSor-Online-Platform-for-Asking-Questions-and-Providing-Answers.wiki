@@ -198,4 +198,8 @@ As mentioned, there are several websites in Turkey that are similar to our site,
 
 [6]Dawei Hu,Shenhua GU,Shitong Wang,Liu Wenyin,Enhong Chen. Question recommendation for user-interactive question answering systems. Proceedings of the 2nd international conference on Ubiquitous information management and communication, January 2008
 
-[7] Quora Website: https://www.quora.com/ . Active since "June 2009".
+[7]Sanchit Aggarwal et al. International Journal of Recent Research Aspects ISSN: 2349-7688,
+Vol. 5, Issue 1, March 2018, pp. 127-132
+
+
+[8] Quora Website: https://www.quora.com/ . Active since "June 2009".
