@@ -21,11 +21,23 @@ There is also a artificial intelligence/machine learning system on SoruSor that 
 # 2. _MACHINE LEARNING_
 
 
-A branch of artificial intelligence (AI) known as machine learning (ML) focuses on creating systems that learn from the data they consume or enhance performance. A broad phrase used to describe robots or systems that imitate human intellect is "artificial intelligence." Artificial intelligence and machine learning are frequently discussed in tandem.
+The act of employing mathematical models to assist a computer in learning without explicit instructions is known as machine learning (ML). It's thought of as a part of artificial intelligence (AI). Algorithms are used in machine learning to find patterns in data. The development of a predictive data model also makes advantage of these patterns. Machine learning outcomes are more precise as more data and experience are collected, just like people get better with more practice.
+Machine learning is a fantastic solution because it is adaptable in situations when data, requests, or tasks are ever-changing or when it is impossible to efficiently develop a solution.
+Artificial intelligence is said to include machine learning. An "intelligent" computer completes tasks independently and thinks like a human. Using a neural network, a collection of algorithms based on the human brain, is one method of teaching a computer to think like a person.
+
+There are several application areas for machine learning, and more are continually being added. The following are some of the most significant advantages that companies have achieved through machine learning projects:
+Finding the solutions: Both organized and unstructured data may be used by machine learning to find patterns and understand the narratives they contain.
+Improving data integrity: Machine learning, which excels at data mining, may take it a step further and continuously enhance its features.
+Increasing consumer satisfaction: Chatbots, voice virtual assistants, adaptive interfaces, and material that is more relevant to the user are a few examples of how machine learning may enhance the user experience.
+Risk reduction: Machine learning keeps up with the continually evolving fraud strategies. To detect fraud efforts early on, machine learning tracks and identifies new trends.
+Predicting customer behaviour: In order to provide the greatest possible client experience, machine learning helps you to study customer-related data and improve product suggestions.
+Reducing costs: Process automation using machine learning frees up time and resources so that your team can concentrate on the important things.
+
 Machine learning uses comparable techniques to data mining and predictive modeling. To find patterns and modify program behaviors, both require data searching. Machine learning is well known to many thanks to online shopping and the advertising that follows each customer's purchase. This is so that online ad distribution may be personalized almost instantly by recommendation engines using machine learning. In addition to tailored marketing, additional typical machine learning use cases include news feed creation, fraud detection, spam filtering, network security threat identification, and threat detection.
 Spam filters were created by email providers to block invasive and unwelcome marketing emails before they reach the inbox. Approximately 80% of emails sent online each day are spam, according to estimates. Email providers help consumers save time and avoid falling victim to fraud by keeping their inboxes free of spam thanks to the spam filter they provide.
 In our project, spam filtering refers to the software used to screen queries and answers as they are sent to the server, find offensive words and phrases, and stop them from appearing on the site.
 Spam filters examine pre-written statements using a variety of rules and standards. For instance, spam filters look for terms like vulgarity and insults in your headlines and sentence content.
+
 
 
 
