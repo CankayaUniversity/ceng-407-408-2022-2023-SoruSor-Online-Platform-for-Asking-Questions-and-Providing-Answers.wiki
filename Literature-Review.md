@@ -107,6 +107,7 @@ JavaScript is a scripting language that is used to provide dynamic behavior to o
 Bootstrap is a collection of free and open-source tools for building responsive web apps and websites. It is the most widely used CSS framework for creating mobile-first, responsive websites. Nowadays, websites are optimized for all browsers (IE, Chrome, and Firefox).
 
 2.Backend Programming 
+
 The server side of a website is referred to as the backend. It is a section of the website that users cannot see or interact with. It is the part of the software that has no direct contact with the users. It is used to organize and store data.
 
 
