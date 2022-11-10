@@ -67,6 +67,66 @@ Expressions that are taboo in a certain society or community. There are several 
 
 
 ## 3.1 _MERN STACK_
+MernStack; It is an open source technology bundle that uses MongoDB for database, Express JS for framework, React for frontend and Node.js software for backend. The SoruSor site is a site created using the mern stack. Thus, a dynamic and fast website is targeted.
+ 
+1.	React JS
+It is a Javascript Library for building React JS user interfaces.
+React enables the development of complex applications that support the ability to load new data without refreshing the web page, enhancing app speed and allowing users a better user experience.
+This permits for better integration with other JavaScript frameworks and libraries.
+    Advantages  of ReactJS
+•	Lightweight DOM for Enhanced Performance
+•	Simple Learning Curve
+•	JSX compatibility
+•	increased performance
+•	Support for Virtual DOM
+•	Data flow would be unidirectional.
+Restrictions of ReactJS
+•	In M-V-C, just one View layer is covered.
+•	A web-application requires extra tooling and external support to perform.
+2.	Express JS
+Express is a Node.js web application framework and a jet, unopinionated minimalist web framework. It includes multiple features that make developing web applications much simpler and quicker than it would be when only Node.js could be used.
+Express.js is started building with the Node.js middleware module connect, which implements its http module. 
+ExpressJS has the following advantages:
+•	Makes Node.js developing web applications jet fast and painless.
+•	Extremely simple to establish and customize.
+•	Allows you to establish application routes based on HTTP techniques and Web addresses.
+•	Includes various middleware modules that may be utilized to perform multiple routines on demand and
+•	response.
+•	Helps with error-handling procedures.
+•	It is a simple task to serve static files and resources from one's application.
+•	Allows the creation of RESTful API servers.
+•	Simple integration with databases  MongoDB.
+  3.MongoDB 
+   MongoDB is an open-source document database that provides app data consistency and is built with scalability and developer flexibility in imagination. MongoDB bridges the gap between fast and scalable key-value stores and relational databases with rich functionality. It is an a kind of NO-SQL database store in which the data is stored as key pair values rather than in a grid of rows and columns.
+Advantages of MongoDB
+•	Clearly defined object structure.
+•	Joins that are simple.
+•	Deep queries are supported.
+•	Tuning is the process of fine-tuning something.
+•	Extremely scalable.
+•	There is no need for application object conversion or mapping.
+•	Internal memory is used to store the working set, allowing for faster data access.
+Disadvantages of MongoDB
+•	Massive amount of data.
+•	Less flexibility in query execution.
+•	There is no transactional support.
+•	At the moment, Map/Reduce (for example, to perform aggregations/data analysis) is not lightning fast.
+4.NodeJS
+Node.js is a JavaScript runtime environment for back-end application development (via Express).
+Node.js is a JavaScript runtime environment for back-end application development (via Express).
+It includes a number of features required for developing web applications, such as networking protocols like HTTP. It also supports the installation of third-party modules via npm, the node package manager. Node.js is an event-driven, asynchronous engine that allows the application to make a request and then continue working on other effective routines instead of trying to stall while waiting for a response.
+When the desired task is completed, the conclusions are returned via pushback functions, enabling parallel computing.
+Advantages of NodeJS 
+•	It is extremely fast.
+•	Open source and constantly growing.
+•	Supports the development of real-time applications.—
+•	Improves overall productivity.
+Disadvantages of NodeJS'
+•	Poor performance when performing CPU-intensive queries.
+•	Large-scale applications perform poorly.
+•	The NodeJS API has an inconsistency problem.
+•	Poor performance when using relational databases.
+
 
 # 4. _CONCLUSION & RELATED WORK_
 In this article, we examined our website SoruSor which users can post questions and receive answers. SoruSor brings people together to exchange information, wisdom, and experiences.
