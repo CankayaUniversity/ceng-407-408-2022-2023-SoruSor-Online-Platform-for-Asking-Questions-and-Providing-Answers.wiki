@@ -114,11 +114,12 @@ The server side of a website is referred to as the backend. It is a section of t
 ## 3.1 _MERN STACK_
 MernStack; It is an open source technology bundle that uses MongoDB for database, Express JS for framework, React for frontend and Node.js software for backend. The SoruSor site is a site created using the mern stack. Thus, a dynamic and fast website is targeted.
  
-1.	React JS
+1.React JS
 It is a Javascript Library for building React JS user interfaces.
 React enables the development of complex applications that support the ability to load new data without refreshing the web page, enhancing app speed and allowing users a better user experience.
 This permits for better integration with other JavaScript frameworks and libraries.
-    Advantages  of ReactJS
+
+Advantages  of ReactJS
 
 •	Lightweight DOM for Enhanced Performance
 
@@ -138,11 +139,12 @@ Restrictions of ReactJS
 
 •	A web-application requires extra tooling and external support to perform.
 
-2.	Express JS
+2.Express JS
+
 Express is a Node.js web application framework and a jet, unopinionated minimalist web framework. It includes multiple features that make developing web applications much simpler and quicker than it would be when only Node.js could be used.
 Express.js is started building with the Node.js middleware module connect, which implements its http module. 
 
-ExpressJS  Advantages:
+Advantages of ExpressJS:
 
 •	Makes Node.js developing web applications jet fast and painless.
 
