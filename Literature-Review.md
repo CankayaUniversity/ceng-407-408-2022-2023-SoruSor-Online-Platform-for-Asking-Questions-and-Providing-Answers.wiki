@@ -136,7 +136,7 @@ Advantages  of ReactJS
 
 Restrictions of ReactJS
 
-•	In M-V-C, just one View layer is covered.
+•	In MVC, just one View layer is covered.
 
 •	A web-application requires extra tooling and external support to perform.
 
