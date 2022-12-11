@@ -59,6 +59,21 @@
 
 ![](https://user-images.githubusercontent.com/76431402/206928472-4586fde5-1a92-4eb6-a2a2-29dfc63fd323.jpg)
 
+> Use Case: Registation & Login
+
+•Register
+
+•Login
+
+•Update User Table
+
+•Access
+
+•Authenticate User Details
+> Diagram:
+
+![image](https://user-images.githubusercontent.com/99600860/206929947-da3c29c8-eff2-458d-a309-10db50eb2f08.png)
+
 > Brief Description:
 
 > Initial step-by-steo Description:
