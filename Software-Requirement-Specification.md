@@ -9,8 +9,17 @@
 ## 3.1 External Interface Requirement 
 ###  User Interfaces
 ###  Hardware Interfaces
+
+• This system, as a web system, can be accessed via computers, mobile devices, and tablets. Online video and audio are supported by our technology. These are supported by hardware on the system.
+
 ###  Software Interfaces
+
+• Because the system will be used online, it will be compatible with all web browsers. SQL database management systems are used to store user data. SQL is a database management technology that enables quick data management. Blockchain is an open source computer program used to secure systems. The.NET framework and Microsoft SQL Server were used to build the crypto wallet, crypto money, and NFT.
+
 ###  Communication Interfaces
+
+• Because the system's many components are dispersed, communication between them is critical. However, because the underlying web operating systems handle the system, it makes no difference how the connection is established. Cameras are used as a system communication interface.
+
 ## 3.2.Functional Requirements
 ###   Profile Management Use Case
 ###   Options Menu Use Case
