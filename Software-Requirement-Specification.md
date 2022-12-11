@@ -8,16 +8,11 @@
 ###  Hardware Interfaces
 ###  Software Interfaces
 ###  Communication Interfaces
-
- ## 3.2.Functional Requirements
-
-    ###   Profile Management Use Case
-   
-    ###   Options Menu Use Case
-
-    ###   Register-Login   Use Case
-
-    ###   Feedback Mode Use Case  
+## 3.2.Functional Requirements
+###   Profile Management Use Case
+###   Options Menu Use Case
+###   Register-Login   Use Case
+###   Feedback Mode Use Case  
 
  ##  3.3. Non-Functional Requirements
    ###  Performance
