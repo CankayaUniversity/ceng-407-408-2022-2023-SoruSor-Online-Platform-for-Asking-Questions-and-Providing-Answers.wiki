@@ -22,6 +22,16 @@
 
 • The object-oriented programming language used in this project allows jobs to be separated and thus easier to manage.
    ###  Security
+There are several protocols, standardizations on this software. 
+
+• TLS (Transport Layer Security)
+
+• HTTPS (Hyper Text Transform Protocol Secure)
+
+• 3D Secure
+
+• IEEE VR Standardization
+
    ###  Reliability
 
 ##  5. Use Cases
