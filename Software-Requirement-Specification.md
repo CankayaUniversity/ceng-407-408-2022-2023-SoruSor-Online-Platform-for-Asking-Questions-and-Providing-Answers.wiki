@@ -40,6 +40,25 @@
 
 ![image](https://user-images.githubusercontent.com/93494195/206909826-9b388eb2-ca0c-4148-a7a4-aa5185f82ca1.png)
 
+> Use Case:
+
+• View Releated Areas
+
+•View Account Detail
+
+•Manage Profile
+
+•View Asked Question
+
+•Edit Profile
+
+•Edit Password
+
+•Control for Security
+> Diagram:
+
+![](https://user-images.githubusercontent.com/76431402/206928472-4586fde5-1a92-4eb6-a2a2-29dfc63fd323.jpg)
+
 > Brief Description:
 
 > Initial step-by-steo Description:
