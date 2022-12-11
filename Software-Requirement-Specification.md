@@ -4,15 +4,25 @@
 
 #  3. Requirement Specification
  ## External Interface Requirement 
+
     ###  User Interfaces
+
     ###  Hardware Interfaces
+
     ###  Software Interfaces
+
     ###  Communication Interfaces
+
  ## Functional Requirements
-    ##  Profile Management Use Case
-    ##  Options Menu Use Case
-    ##  Register-Login   Use Case
-    ##  Feedback Mode Use Case  
+
+    ###   Profile Management Use Case
+
+    ###   Options Menu Use Case
+
+    ###   Register-Login   Use Case
+
+    ###   Feedback Mode Use Case  
+
  ##  3.3. Non-Functional Requirements
    ###  Performance
  •	In order for the app to function properly, users must have 150 MB of free space on their mobile phones. However, there is no need to download the software onto computers because it is available on the internet.
