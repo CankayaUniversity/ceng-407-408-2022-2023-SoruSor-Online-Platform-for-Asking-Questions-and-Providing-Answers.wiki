@@ -1,10 +1,19 @@
-## 1. Introduction
+# 1. Introduction
 
-##  2. General Description
+#  2. General Description
 
-##  3. Interface Requirements
-
-##  4. Non-Functional Requirements
+#  3. Requirement Specification
+ ## External Interface Requirement 
+    ###  User Interfaces
+    ###  Hardware Interfaces
+    ###  Software Interfaces
+    ###  Communication Interfaces
+ ## Functional Requirements
+    ##  Profile Management Use Case
+    ##  Options Menu Use Case
+    ##  Register-Login   Use Case
+    ##  Feedback Mode Use Case  
+ ##  3.3. Non-Functional Requirements
    ###  Performance
  •	In order for the app to function properly, users must have 150 MB of free space on their mobile phones. However, there is no need to download the software onto computers because it is available on the internet.
 
@@ -35,6 +44,6 @@ There are several protocols, standardizations on this software.
    ###  Reliability
 • The database that the system uses responds to each search within 99% of the time.
 
-##  5. Use Cases
 
-##  6. References
+
+##  4. References
