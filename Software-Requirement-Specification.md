@@ -54,7 +54,7 @@
 
 •Edit Password
 
-•Control for Security
+
 > Diagram:
 
 ![](https://user-images.githubusercontent.com/76431402/206928472-4586fde5-1a92-4eb6-a2a2-29dfc63fd323.jpg)
