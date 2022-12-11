@@ -33,6 +33,7 @@ There are several protocols, standardizations on this software.
 • IEEE VR Standardization
 
    ###  Reliability
+• The database that the system uses responds to each search within 99% of the time.
 
 ##  5. Use Cases
 
