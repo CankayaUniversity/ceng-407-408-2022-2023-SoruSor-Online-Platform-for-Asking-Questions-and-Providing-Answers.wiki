@@ -3,20 +3,16 @@
 #  2. General Description
 
 #  3. Requirement Specification
- ## External Interface Requirement 
+## 3.1 External Interface Requirement 
+###  User Interfaces
+###  Hardware Interfaces
+###  Software Interfaces
+###  Communication Interfaces
 
-    ###  User Interfaces
-
-    ###  Hardware Interfaces
-
-    ###  Software Interfaces
-
-    ###  Communication Interfaces
-
- ## Functional Requirements
+ ## 3.2.Functional Requirements
 
     ###   Profile Management Use Case
-
+   
     ###   Options Menu Use Case
 
     ###   Register-Login   Use Case
