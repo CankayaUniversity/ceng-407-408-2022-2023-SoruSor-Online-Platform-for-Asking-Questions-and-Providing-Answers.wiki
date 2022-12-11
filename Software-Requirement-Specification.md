@@ -14,6 +14,7 @@
 
 
    ###  Usability
+•	In addition to PCs, this application software supports Android and iOS users. As a result, users must understand how to use mobile devices, tablets, and computers. The application includes multiple languages; users can view the pages in the language of their choice. Users should be satisfied with the system's interface.
    ###  Supportability
    ###  Security
    ###  Reliability
