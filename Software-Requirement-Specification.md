@@ -42,7 +42,7 @@
 
 > Use Case:
 
-• View Releated Areas
+•View Releated Areas
 
 •View Account Detail
 
