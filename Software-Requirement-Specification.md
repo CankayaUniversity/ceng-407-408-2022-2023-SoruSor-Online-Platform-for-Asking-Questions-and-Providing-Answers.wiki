@@ -2,9 +2,9 @@
 ## 1.1.Purpose
 ## 1.2.Scope of Project
 #  2. General Description
-## Glossary
-## User Characteristics
-## Overview of Functional Reuirement
+## 2.1.Glossary
+## 2.2.User Characteristics
+## 2.3.Overview of Functional Reuirement
 #  3. Requirement Specification
 ## 3.1 External Interface Requirement 
 ###  User Interfaces
