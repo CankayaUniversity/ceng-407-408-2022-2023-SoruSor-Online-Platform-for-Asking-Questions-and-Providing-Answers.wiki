@@ -25,6 +25,19 @@
 ###   Options Menu Use Case
 ###   Register-Login   Use Case
 ###   Feedback Mode Use Case  
+> Use Case:
+
+• View Top Questions
+
+•View Feedbacks
+
+•Give a Feedback
+
+•Connect the Database
+
+•Control for Security
+> Diagram:
+
 ![image](https://user-images.githubusercontent.com/93494195/206909826-9b388eb2-ca0c-4148-a7a4-aa5185f82ca1.png)
 
 
