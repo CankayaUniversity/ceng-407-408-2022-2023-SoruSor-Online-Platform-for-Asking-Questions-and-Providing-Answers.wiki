@@ -1,5 +1,8 @@
 # 1. Introduction
 ## 1.1.Purpose
+
+The purpose of this document is to describe our website called Ask Question. Our aim with this website is to convey the right information and the opinions of the people on the issues that do not require the right information, to the person asking the question in the fastest way possible. The project's requirements are described in full in this paper. It represents the suggested software features, limitations, and features that have been defined.
+
 ## 1.2.Scope of Project
 #  2. General Description
 ## 2.1.Glossary
