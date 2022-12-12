@@ -4,6 +4,10 @@
 The purpose of this document is to describe our website called SoruSor. Our aim with this website is to convey the right information and the opinions of the people on the issues that do not require the right information, to the person asking the question in the fastest way possible. The project's requirements are described in full in this paper. It represents the suggested software features, limitations, and features that have been defined.
 
 ## 1.2.Scope of Project
+
+It is a well-known fact that not everyone's ability to google information is the same. Some people can find information quickly and accurately, while others may not. Thanks to this website, the right information and the opinions of the people on the issues that do not require the right information are conveyed to the person asking the question, and it is ensured that the person can easily access the information. Although there are such sites for foreigners, there is no easy-to-use and reliable questioning site for Turkey. The user interfaces of some sites that are in use in Turkey and that serve the same purpose are not sufficient and they cannot provide the desired information in a comfortable and professional way.
+
+The purpose of our SoruSor site is to serve this purpose by providing users with a beautiful and effective user interface, using a technology that is mostly based on user votes, understanding the main idea and preventing elements containing insults, violence and offensive attitudes, with accurate information resources based on the opinions of experts or opinions on a subject. aimed to do. This website allows users to access the right information effectively and quickly. At the same time, it prevents users from accessing harmful content while accessing this information. This project provides users with easy use and access. Thus, users access our website to get accurate information and to get the opinion of other users about a subject.
 #  2. General Description
 ## 2.1.Glossary
 ## 2.2.User Characteristics
