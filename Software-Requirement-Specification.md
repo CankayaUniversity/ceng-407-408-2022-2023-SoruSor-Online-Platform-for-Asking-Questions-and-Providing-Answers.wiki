@@ -22,7 +22,7 @@ There are two types of users who are also actors, such as the person asking the 
 
 Person asking the question:
 ✓ Can register to the system or log in to the system if you have an account.
-✓ Can browse the questions asked and their answers
+✓ Can browse the questions asked and their answers 
 ✓ Can see the list of unanswered questions.
 ✓ Can customize homepage flow.
 ✓ There are suggestions and customizations that will allow users to spend more time on the platform.
