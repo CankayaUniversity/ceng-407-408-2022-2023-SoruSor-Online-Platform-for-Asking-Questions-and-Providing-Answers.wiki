@@ -16,7 +16,7 @@ On our website, you may search for questions and answers based on the themes you
 ## 2.2.User Characteristics
 
 Mostly, the students who want to reach the right information and there will be people who have knowledge on a certain subject or who want to receive/give ideas.
-## 2.3.Overview of Functional Reuirement
+## 2.3.Overview of Functional Requirement
 #  3. Requirement Specification
 ## 3.1 External Interface Requirement 
 ###  User Interfaces
