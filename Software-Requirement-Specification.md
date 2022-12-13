@@ -109,6 +109,20 @@ Person who answered the question:
 
 ![image](https://user-images.githubusercontent.com/99600860/206929947-da3c29c8-eff2-458d-a309-10db50eb2f08.png)
 
+> Use Case: Add a Question
+
+* Add a Question
+* Select a Category
+* Choose Access
+* Filter Validation
+* View Asked Questions
+* Share Post via Another App
+* Share the Question
+
+
+![usecase ddy](https://user-images.githubusercontent.com/116029726/207430410-09813c81-4524-4292-8134-03594a0e5740.PNG)
+
+
 > Brief Description:
 
 > Initial step-by-steo Description:
