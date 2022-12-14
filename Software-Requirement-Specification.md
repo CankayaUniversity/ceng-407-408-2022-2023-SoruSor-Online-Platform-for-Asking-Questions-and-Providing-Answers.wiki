@@ -816,11 +816,21 @@ Person who answered the question:
 *  Can give an opinion to the questions of users who do not want objective information.
 
 #  3. Requirement Specification
+
 ## 3.1 External Interface Requirement 
+
 ###  User Interfaces
+
+• Back-end Software: Microsoft SQL, Node.js
+
+• Front-end Software: React JS ,HTML,CSS,Javascript
+
+
 ###  Hardware Interfaces
 
 • This system, as a web system, can be accessed via computers. Online video and audio are supported by our technology. These are supported by hardware on the system.
+
+• In all operating systems, this website can be used actively at full working capacity.
 
 ###  Software Interfaces
 
@@ -930,3 +940,11 @@ There are several protocols, standardizations on this software.
 
 
 ##  4. References
+
+[1]https://www.tutorialspoint.com/uml/uml_use_case_diagram.htm
+
+[2]Web Site Usability, Design, and Performance Metrics [Jonathan W. Palmer] https://doi.org/10.1287/isre.13.2.151.88
+
+[3]Website Usability [https://link.springer.com/chapter/10.1007/978-1-84628-795-4_3]
+
+[4]Website Requirements [https://www.usability.gov/how-to-and-tools/methods/requirements.html]
