@@ -62,7 +62,9 @@ Person who answered the question:
 
 
 > Diagram:
-![image](https://user-images.githubusercontent.com/93494195/207705149-6793d91d-1a29-408e-97f2-6b363c93192b.png)
+
+![image](https://user-images.githubusercontent.com/93494195/207705715-9d1265db-761b-4313-9b9c-06c1d708045a.png)
+
 
 
 
