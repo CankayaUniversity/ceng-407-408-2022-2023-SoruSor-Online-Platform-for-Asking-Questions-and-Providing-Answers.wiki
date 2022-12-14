@@ -57,17 +57,11 @@ Person who answered the question:
 
 ## 3.2.Functional Requirements
 
-> Use Case:
+> Use Case: Answer a Question
 
 •View Questions
 
-   •Search a Content
-
-   •Select popular Questions
-
 •View Feedbacks
-
-   •Like/Dislike
 
 •Follow/Unfollow/Block
 
