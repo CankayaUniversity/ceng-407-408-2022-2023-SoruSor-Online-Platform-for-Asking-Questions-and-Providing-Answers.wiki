@@ -59,7 +59,23 @@ Person who answered the question:
 
 > Use Case:
 
+•View Questions
 
+   •Search a Content
+
+   •Select popular Questions
+
+•View Feedbacks
+
+   •Like/Dislike
+
+•Follow/Unfollow/Block
+
+•Give a Feedback
+
+•Filter
+
+•See Notifications
 
 > Diagram:
 
