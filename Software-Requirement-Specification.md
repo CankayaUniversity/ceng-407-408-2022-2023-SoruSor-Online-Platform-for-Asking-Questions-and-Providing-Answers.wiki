@@ -128,10 +128,6 @@ Person who answered the question:
 ![usecase ddy](https://user-images.githubusercontent.com/116029726/207430410-09813c81-4524-4292-8134-03594a0e5740.PNG)
 
 
-> Brief Description:
-
-> Initial step-by-steo Description:
-
 
  ##  3.3. Non-Functional Requirements
    ###  Performance
