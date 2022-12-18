@@ -796,7 +796,7 @@ Mostly, the students who want to reach the right information and there will be p
 
 There are two types of users who are also actors, such as the person asking the question and the person answering the question.
 
-Person who asking the question:
+Person who is asking the question:
 *  Can register to the system or log in to the system if you have an account.
 *  Can browse the questions asked and their answers 
 *  Can see the list of unanswered questions.
@@ -806,7 +806,7 @@ Person who asking the question:
 *  Can see questions and answers from all over the world.
 *  Seeing and accessing harmful content is prevented.
 
-Person who answered the question:
+Person who is answering  the question:
 *  Can register to the system or log in to the system if you have an account.
 *  Can browse the questions asked and their answers
 *  Can see the list of unanswered questions.
