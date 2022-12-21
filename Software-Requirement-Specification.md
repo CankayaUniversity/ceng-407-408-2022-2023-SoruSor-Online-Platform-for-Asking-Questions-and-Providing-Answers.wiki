@@ -944,7 +944,7 @@ There are several protocols, standardizations on this software.
 
 ##  4. References
 
-[1]https://www.tutorialspoint.com/uml/uml_use_case_diagram.htm
+[1] UML - Use Case Diagrams [https://www.tutorialspoint.com/uml/uml_use_case_diagram.htm]
 
 [2]Web Site Usability, Design, and Performance Metrics [Jonathan W. Palmer] https://doi.org/10.1287/isre.13.2.151.88
 
