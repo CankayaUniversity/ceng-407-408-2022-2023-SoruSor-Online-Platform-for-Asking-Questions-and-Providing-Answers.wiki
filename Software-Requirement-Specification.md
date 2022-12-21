@@ -807,13 +807,14 @@ Person who is asking the question:
 *  Seeing and accessing harmful content is prevented.
 
 Person who is answering  the question:
-*  Can register to the system or log in to the system if you have an account.
-*  Can browse the questions asked and their answers
-*  Can see the list of unanswered questions.
-*  Can customize homepage flow.
-*  Can like answers.
-*  He/she can answer questions matching his field as an expert.
-*  Can give an opinion to the questions of users who do not want objective information.
+* Can register to the system or log in to the system if the user has an account.
+* Can browse the questions asked and their answers.
+* Can see the list of unanswered questions.
+* Can customize homepage flow.
+* Can like answers.
+* Can answer questions matching his field as an expert.
+* Can give an opinion to the questions of users who do not want objective information.
+
 
 #  3. Requirement Specification
 
