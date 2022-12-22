@@ -938,10 +938,9 @@ Person who is answering  the question:
 
    ###  Usability
 •	In addition to PCs, this application software supports  users. As a result, users must understand how to use computers. Users should be satisfied with the system's interface.
-•	The user can reach the desired page with 2-3 clicks.
-
 
 • The user can access the desired section with just two clicks
+
    ###  Supportability
 • The codes must be easy to understand.
 
