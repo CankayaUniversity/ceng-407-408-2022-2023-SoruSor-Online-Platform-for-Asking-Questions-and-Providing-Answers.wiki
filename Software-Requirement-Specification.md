@@ -924,6 +924,8 @@ Person who is answering  the question:
 
    ###  Usability
 •	In addition to PCs, this application software supports  users. As a result, users must understand how to use computers. Users should be satisfied with the system's interface.
+•	The user can reach the desired page with 2-3 clicks.
+
 
 • The user can access the desired section with just two clicks
    ###  Supportability
@@ -936,6 +938,11 @@ Person who is answering  the question:
 There are several protocols, standardizations on this software. 
 
 • HTTPS (Hyper Text Transform Protocol Secure)
+
+• SHA-256 (Secure Hashing Algorithm)
+
+• SHA-512 (Secure Hashing Algorithm)
+
 
    ###  Reliability
 • The database that the system uses responds to each search within 99% of the time.
