@@ -913,6 +913,20 @@ Person who is answering  the question:
 
 ![usecase ddy](https://user-images.githubusercontent.com/116029726/207430410-09813c81-4524-4292-8134-03594a0e5740.PNG)
 
+> Use Case: Category
+
+•Manage Related Category
+
+•Delete & Add Related Category
+
+•Create a New Category
+
+•Add new Related Category Suggested by system.
+
+
+> Diagram:
+
+![Screenshot_1](https://user-images.githubusercontent.com/76431402/209175029-2b6b6764-e86f-4770-8013-925805c51cfc.jpg)
 
 
  ##  3.3. Non-Functional Requirements
