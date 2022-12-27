@@ -3,6 +3,9 @@
 
  ##   1.1. Purpose of the document
 
+The purpose of this Software Design Document is providing the details of project titled as “SoruSor”.
+
+
 ##    1.2. Scope of the software
 
 ##    1.3. Overview of the software architecture
