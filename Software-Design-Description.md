@@ -5,6 +5,8 @@
 
 The purpose of this Software Design Document is providing the details of project titled as “SoruSor”.
 
+The target audience includes persons who have expertise about a certain topic or who want to receive or provide ideas, as well as students who want to find the correct information.The goal of this website is to provide the questioner with accurate information as quickly as possible, as well as opinions of individuals on subjects that do not need accurate knowledge.
+
 
 ##    1.2. Scope of the software
 
