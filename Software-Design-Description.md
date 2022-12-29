@@ -14,6 +14,8 @@ Using the topics you choose, you may search for questions and answers on our web
 
 ##    1.2. Scope of the software
 
+This document contains a complete description of the design of SoruSor.
+
 ##    1.3. Overview of the software architecture
 
 # 2. Requirements
