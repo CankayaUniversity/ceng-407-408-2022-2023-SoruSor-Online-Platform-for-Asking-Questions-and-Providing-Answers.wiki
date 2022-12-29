@@ -38,6 +38,10 @@ This document contains a complete description of the design of SoruSor.
 > Activity Diagram
 ![image](https://user-images.githubusercontent.com/93494195/210009951-9ea4ecf3-064e-44d0-a9bb-0a59ec50ea17.png)
 
+> Class Diagram
+
+> Sequence Diagram
+
 
 # 4. Detailed Design
 
