@@ -9,6 +9,8 @@ The target audience includes persons who have expertise about a certain topic or
 
 The aim of our SoruSor site is to achieve this goal by giving users a user interface that is appealing and functional, utilizing technology that relies heavily on user votes, comprehending the main idea and avoiding elements that contain insults, violence, and offensive attitudes, and providing accurate information resources based on the opinions of experts or opinions on a subject. Users may quickly and efficiently get the appropriate information using this website. While users are receiving this information, it stops them from accessing harmful stuff. Users may utilize and access this project with ease. Users use our website in order to learn the truth about a topic and to learn what other users think about it.
 
+Using the topics you choose, you may search for questions and answers on our website, and the results will appear in your feed. It includes a wide range of subjects, such as physics, mathematics, philosophy, literature, photography, mobile apps, and gastronomy. Users may do interest-based searches and customize their feeds. The website and mobile app have received a ton of really helpful and instructive information from users all around the world. There are some accurate and objective queries. Others draw on personal encounters or want a professional assessment. People share their own, positive and negative, experiences in this field, providing other users an opportunity to comment and get new perspective.
+
 
 ##    1.2. Scope of the software
 
