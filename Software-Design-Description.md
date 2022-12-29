@@ -7,6 +7,8 @@ The purpose of this Software Design Document is providing the details of project
 
 The target audience includes persons who have expertise about a certain topic or who want to receive or provide ideas, as well as students who want to find the correct information.The goal of this website is to provide the questioner with accurate information as quickly as possible, as well as opinions of individuals on subjects that do not need accurate knowledge.
 
+The aim of our SoruSor site is to achieve this goal by giving users a user interface that is appealing and functional, utilizing technology that relies heavily on user votes, comprehending the main idea and avoiding elements that contain insults, violence, and offensive attitudes, and providing accurate information resources based on the opinions of experts or opinions on a subject. Users may quickly and efficiently get the appropriate information using this website. While users are receiving this information, it stops them from accessing harmful stuff. Users may utilize and access this project with ease. Users use our website in order to learn the truth about a topic and to learn what other users think about it.
+
 
 ##    1.2. Scope of the software
 
