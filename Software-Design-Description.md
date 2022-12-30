@@ -51,7 +51,7 @@ This document contains a complete description of the design of SoruSor.
  ##   4.2. Interfaces between the components
 
  ##   4.3. Data structures and algorithms used
-Ordered Array:
+> Ordered Array:
 
 As advantages:
 
@@ -62,7 +62,7 @@ As  disadvantages:
 
 Slow search, slow delete, and limited functionality.
 
-Distributed Hash Table:
+> Distributed Hash Table:
 
 As advantages:
 
@@ -73,32 +73,32 @@ As  disadvantages:
 
 Slow delete, slow access if key is unknown. Causes insufficient memory usage.
 
-Server Selection Algorithms:
+> Server Selection Algorithms:
 
 As advantages:
 
 As  disadvantages: 
 
-Backtracking Algorithm:
+> Backtracking Algorithm:
+
+ As advantages:
+
+As  disadvantages: 
+
+> JSON:
 
 As advantages:
 
 As  disadvantages: 
 
-JSON:
 
-As advantages:
-
-As  disadvantages: 
-
-
-B-tree:
+> B-tree:
 
 As advantages:
 
  As  disadvantages: 
 
-Stack:
+> Stack:
 
 As advantages:
 
