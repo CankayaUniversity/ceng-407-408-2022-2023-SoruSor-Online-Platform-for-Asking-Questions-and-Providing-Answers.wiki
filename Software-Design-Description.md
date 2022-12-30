@@ -51,6 +51,59 @@ This document contains a complete description of the design of SoruSor.
  ##   4.2. Interfaces between the components
 
  ##   4.3. Data structures and algorithms used
+Ordered Array:
+
+As advantages:
+
+ Fast adding.
+Elements can be called out of order.
+
+As  disadvantages: 
+
+Slow search, slow delete, and limited functionality.
+
+Distributed Hash Table:
+
+As advantages:
+
+It is aimed to create a dynamic database using the hashing method or distributed hash table on our SoruSor website, where we use MongoDB, a Nosql-based database.
+At the same time, we use distributed hash table Javascript on our site, which is suitable for fast storage and fast search for arrays and objects.
+
+As  disadvantages:
+
+Slow delete, slow access if key is unknown. Causes insufficient memory usage.
+
+Server Selection Algorithms:
+
+As advantages:
+
+As  disadvantages: 
+
+Backtracking Algorithm:
+
+As advantages:
+
+As  disadvantages: 
+
+JSON:
+
+As advantages:
+
+As  disadvantages: 
+
+
+B-tree:
+
+As advantages:
+
+ As  disadvantages: 
+
+Stack:
+
+As advantages:
+
+As  disadvantages: 
+
 
 # 5. User Interface Design
 
