@@ -36,6 +36,7 @@ This document contains a complete description of the design of SoruSor.
 
    ## 3.3. Diagrams or sketches of the architecture
 > Activity Diagram
+
 ![image](https://user-images.githubusercontent.com/93494195/210041663-48b5e593-f011-4ac7-af4c-be2d2cd18966.png)
 
 
