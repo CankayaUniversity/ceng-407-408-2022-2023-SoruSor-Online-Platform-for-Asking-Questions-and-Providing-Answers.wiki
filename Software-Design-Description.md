@@ -62,7 +62,29 @@ This document contains a complete description of the design of SoruSor.
 
   ##  6.1. High-level description of the implementation plan
 
+The major goal of SoruSor is to create in our nation a platform for questions and answers that is based on scientific knowledge sharing. There is no shortage of topics at all on SoruSor.Depending on the subjects you've selected, you can search for questions and answers; these results will show up in your feed.There are several topics covered, including science, arithmetic, philosophy, cinema, photography, mobile apps, baking, and creative writing.The vast bulk of the content on the website and mobile app was provided as a gift by people all around the world and is highly informative and helpful.While some of the queries are factual in nature, others seek an expert's insight or speak to the author's own experiences.People discuss their personal experiences—both good and bad—on this topic.It genuinely gives you a new perspective on a variety of subjects. Here, there's also a system of upvotes and downvotes.Your comment will get better the more upvotes it receives.On SoruSor, there is also an a.i. learning system that makes sure that there are no aggressive or destructive comments or responses.
+
+ We aim to complete the project by June 23.
+There are several dangers associated with the project, such as the inability to access enough artificial intelligence resources and libraries or the inability to achieve some of the requirements required in the project.
+
+
  ##   6.2. Dependencies and external libraries
+
+HyperText Markup Language is referred to as HTML.The front end of web pages are made using markup language.It serves as a skeleton since it is utilized to build a website's structure.
+
+A straightforward language called CSS, or Cascading Style Sheets, was created to make the process of creating attractive web pages simpler.It's used in the layout of our website.
+
+The programming language JavaScript that is utilized to provide our website dynamic activity.
+
+For creating responsive web apps and websites, Bootstrap is a suite of open-source, free technologies.The most popular CSS framework for developing responsive, mobile-first websites is this one.Today's webpages are fully browser-compatible .
+ 
+React JS It's a Javascript library used to create user interfaces for React JS.React makes it possible to create intricate apps that allow for the loading of new data without reloading the web page, improving app performance and providing users with a more enjoyable experience.Better interoperability with some other JavaScript libraries and tools is made possible by this.
+
+The Node.js web app framework Express JS is a simple, minimalistic web framework. It has several capabilities that make creating web apps much simpler and faster than it would be if Node.js were the sole option.
+
+An open-source document database called MongoDB ensures consistency in app data and was designed with scalability and developer creativity in mind. With its extensive capabilities, MongoDB bridges the gap between quick and flexible important stores and database systems.
+A JavaScript execution framework called Node.js is used to create back-end applications (via Express). It has a variety of capabilities, including networking protocols like HTTP, that are necessary for creating web applications. Additionally, it enables the use of npm, the node package manager, to install third-party modules.
+
 
   ##  6.3. Development and testing environment
 
