@@ -41,8 +41,10 @@ This document contains a complete description of the design of SoruSor.
 
 
 > Class Diagram
+![image](https://user-images.githubusercontent.com/93494195/210174886-d35f74eb-802c-4729-a5f4-ee53469a1119.png)
 
-> Sequence Diagram
+
+
 
 
 # 4. Detailed Design
