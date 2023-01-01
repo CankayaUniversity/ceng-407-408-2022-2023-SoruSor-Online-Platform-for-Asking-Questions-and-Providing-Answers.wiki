@@ -40,7 +40,9 @@ This document contains a complete description of the design of SoruSor.
 ![image](https://user-images.githubusercontent.com/93494195/210041663-48b5e593-f011-4ac7-af4c-be2d2cd18966.png)
 
 
+
 > Class Diagram
+
 ![image](https://user-images.githubusercontent.com/93494195/210174886-d35f74eb-802c-4729-a5f4-ee53469a1119.png)
 
 
