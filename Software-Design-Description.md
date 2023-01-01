@@ -72,6 +72,20 @@ On this software, there are numerous protocols and standardizations.
 
   ##  3.2. Detailed description of the components and their interactions
 
+> Filter System:
+
+> SingUp:
+
+> Login:
+
+> ManageProfile:
+
+> Category:
+
+> Question:
+
+> Answer :
+
    ## 3.3. Diagrams or sketches of the architecture
 > Activity Diagram
 
@@ -90,8 +104,34 @@ On this software, there are numerous protocols and standardizations.
 # 4. Detailed Design
 
 ##    4.1. Detailed design of each component
+> Filter System:
+
+> SingUp:
+
+> Login:
+
+> ManageProfile:
+
+> Category:
+
+> Question:
+
+> Answer :
 
  ##   4.2. Interfaces between the components
+> Filter System:
+
+> SingUp:
+
+> Login:
+
+> ManageProfile:
+
+> Category:
+
+> Question:
+
+> Answer :
 
  ##   4.3. Data structures and algorithms used
 
