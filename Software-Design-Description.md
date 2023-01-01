@@ -26,6 +26,41 @@ This document contains a complete description of the design of SoruSor.
 
   ##  2.2. Non-functional requirements
 
+> Performance
+
+• The database search must return results in no more than two seconds.
+
+• Regardless of the response, the system must respond within 5 seconds of registration.
+
+> Usability
+
+• This application software supports users in addition to PCs. Users must therefore comprehend how to use computers. The user interface of the system should be satisfactory.
+
+• It takes just two clicks for the user to reach the desired part.
+
+> Supportability
+
+• The codes ought to be simple to comprehend.
+
+• The design architecture needs to be completely documented in every way.
+
+• This project's object-oriented programming language enables the separation of tasks, making management simpler.
+
+> Security
+
+On this software, there are numerous protocols and standardizations.
+
+• HTTPS (Hyper Text Transform Protocol Secure)
+
+• SHA-256 (Secure Hashing Algorithm) 
+
+• SHA-512 (Secure Hashing Algorithm)
+
+> Reliability
+
+• In 99% of cases, the database that the system utilizes responds to each search.
+
+
   ##  2.3. Constraints and assumptions
 
 # 3. Architecture
