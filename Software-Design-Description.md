@@ -56,12 +56,14 @@ This document contains a complete description of the design of SoruSor.
  ##   4.2. Interfaces between the components
 
  ##   4.3. Data structures and algorithms used
+
 > Ordered Array:
 
 As advantages:
 
  Fast adding.
-Elements can be called out of order.
+
+ Elements can be called out of order.
 
 As  disadvantages: 
 
@@ -72,43 +74,49 @@ Slow search, slow delete, and limited functionality.
 As advantages:
 
 It is aimed to create a dynamic database using the hashing method or distributed hash table on our SoruSor website, where we use MongoDB, a Nosql-based database.
+
 At the same time, we use distributed hash table Javascript on our site, which is suitable for fast storage and fast search for arrays and objects.
 
 As  disadvantages:
 
 Slow delete, slow access if key is unknown. Causes insufficient memory usage.
 
-> Server Selection Algorithms:
+> Server Selection Algorithm:
 
 As advantages:
 
+A fast sorting algorithm can be designed with selection sort, which can be used in the server program.
+
+The purpose of this server algorithm is that the user can do a quick search while using the website. Thus, a dynamic website is aimed.
+
 As  disadvantages: 
+
+If it turns into a website with many topics, the SoruSo site may run slow as this algorithm gives errors or consumes too much memory. This negatively affects the dynamic website feature of the SoruSor site. Therefore, quick sort can also be considered instead of this algorithm.
 
 > Backtracking Algorithm:
 
- As advantages:
+As advantages:
+
+We assume that the backtracking algorithm, which is an heuristic algorithm, is an algorithm that can be used for the filtering feature of our website.
+This algorithm, which is used in the labyrinth, tries every path that goes to the target, if the target cannot be reached, it returns and continues on a different path.
+
+With this feature of the algorithm, it determines all the bad words in a list that we have created in the database as a target, and if the user has used one of these bad words, it is detected by backtracking search.
 
 As  disadvantages: 
 
-> JSON:
-
-As advantages:
-
-As  disadvantages: 
-
-
-> B-tree:
-
-As advantages:
-
- As  disadvantages: 
+While searching for words that are forbidden to use the backtracking algorithm, it should be prevented from searching for a word that has been searched before. Otherwise, it will cause time and memory loss.
 
 > Stack:
 
 As advantages:
 
+It can be an advantageous data structure for the latest database components and memory management.
+
+it can also be useful for backtracking.
+
 As  disadvantages: 
 
+However, due to last in, first out feature, it is difficult to reach the desired component, so it may waste memory.
 
 # 5. User Interface Design
 
