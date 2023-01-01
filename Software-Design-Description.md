@@ -32,6 +32,9 @@ This document contains a complete description of the design of SoruSor.
 
    ## 3.1. High-level overview of the software architecture
 
+![image](https://user-images.githubusercontent.com/93494195/210178546-10ddabb1-45f0-4668-99e6-c3f1828f4fcd.png)
+
+
   ##  3.2. Detailed description of the components and their interactions
 
    ## 3.3. Diagrams or sketches of the architecture
