@@ -259,7 +259,7 @@ https://www.guru99.com/what-everybody-ought-to-know-about-test-planing.html
 
 # 8. Maintenance
 
-  ##  8.1. Description of the plan for maintaining and updating the software, process for tracking and fixing bugs
+  ##  8.1. Description of the plan for maintaining and updating the software, process for track and fix bugs
 
   Our plan to maintain and update the software and process for tracking and fixing bugs for our Website is as follows:
 
