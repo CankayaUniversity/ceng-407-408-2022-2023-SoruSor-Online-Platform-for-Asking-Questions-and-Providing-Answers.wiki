@@ -259,9 +259,19 @@ https://www.guru99.com/what-everybody-ought-to-know-about-test-planing.html
 
 # 8. Maintenance
 
-  ##  8.1. Description of the plan for maintaining and updating the software
+  ##  8.1. Description of the plan for maintaining and updating the software, process for tracking and fixing bugs
 
-  ##  8.2. Description of the process for tracking and fixing bugs
+  Our plan to maintain and update the software for our Website is as follows:
+* Every 7 days, the database logs and web server logs will be checked for errors.
+
+* If there is an error after the check, it will be aimed to be corrected within the same day so that users do not experience problems.
+
+* Apart from the control done every 7 days, an area will be created so that users can report possible bugs on our site.
+
+* If a bug is reported to the system by the user, our goal is to resolve this issue within 24 hours.
+
+* In addition, we aim to have a system that receives requests and recommendations from users other than bugs, collects them on a weekly basis and turns them into a report.
+
 
 # 9. Conclusion
 
