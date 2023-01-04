@@ -102,9 +102,10 @@ MongoDB will be hosted on our Database Tier (Model). This is where we will keep 
 
 > HomePage:
 
-When visitors enter a site, they want to see everything on their screen. They don't want to do any scrolling. That's why we decided to make the Homepage be the landing page. The most popular topics will be displayed on the main page so that the visitors can be interested in our website. So the main page is for visitors, not members. The potential user visiting the main page will notice that there are features such as liking and following popular questions and answers and will want to become a member.
-
 > SingUp:
+
+
+When visitors enter a site, they want to see everything on their screen. They don't want to do any scrolling. That's why we decided to make the Homepage be the landing page. The most popular topics will be displayed on the main page so that the visitors can be interested in our website. So the main page is for visitors, not members. The potential user visiting the main page will notice that there are features such as liking and following popular questions and answers and will want to become a member.
 
 > Category:
 
