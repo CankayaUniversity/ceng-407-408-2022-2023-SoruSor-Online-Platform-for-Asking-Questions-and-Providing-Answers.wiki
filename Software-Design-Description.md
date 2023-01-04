@@ -253,6 +253,8 @@ However, due to last in, first out feature, it is difficult to reach the desired
 
  ##   5.1. Description of the user interface
 
+This is the main UI (user interface) of the project. Users can access Communities (which are topics), hot and new questions, see the question of the day, preferably add a new question and generally control their way of feed. The color which is chosen for the website is blue, since etymologically, the term "true blue" has been used to describe trustworthiness for centuries.
+
   ##  5.2. Mockups or sketches of the user interface
 
 ![image](https://user-images.githubusercontent.com/93494195/210628729-e46264ad-2635-4358-b955-ab257174ba38.png)
