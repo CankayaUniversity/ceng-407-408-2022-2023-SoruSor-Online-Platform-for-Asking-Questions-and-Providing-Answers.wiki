@@ -102,6 +102,8 @@ MongoDB will be hosted on our Database Tier (Model). This is where we will keep 
 
 > HomePage:
 
+When visitors enter a site, they want to see everything on their screen. They do not want to make any scrolling. The home page of this website is designed to attract the attention of visitors. It is easy to use and can see popular topics on the home page of the website. cannot use other functions. Visitors will want to become a member by seeing popular topics.
+
 > SingUp:
 
 
