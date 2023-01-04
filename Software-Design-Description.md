@@ -226,6 +226,9 @@ However, due to last in, first out feature, it is difficult to reach the desired
 
   ##  5.2. Mockups or sketches of the user interface
 
+![image](https://user-images.githubusercontent.com/93494195/210621546-f00a991b-6d10-4e8e-aab9-b16e8beae207.png)
+
+
 # 6. Implementation
 
   ##  6.1. High-level description of the implementation plan
@@ -268,6 +271,8 @@ After the product demo is made, we intend to evaluate the first version's user e
 Testing that corresponds to the guidelines and concepts of agile software development is known as "agile testing." Agile testing approach is continuous rather than sequential . Software testing is now the duty of the entire team thanks to Agile and Agile Testing, and quality is no longer simply the tester's job. Testing becomes more proactive and systematic when faulty findings continue to be produced rather than problem identification. It makes reference to Agile tenets. Customer demands and customers are its main priorities. Testing starts, and testing and development are continuously integrated.
 
 The time provided for a certain project phase is known as a sprint. When the sprints are finished, the project is deemed to be finished. Team members may dispute on whether the project's development has been adequate, but at a certain point in the process, no further work will be done on this subject. The project's remaining phases will continue to be developed according to their own timelines.
+
+![image](https://user-images.githubusercontent.com/93494195/210621651-1954b6a1-8f34-4edf-aa17-7caebeae07a3.png)
 
 
 The general concepts of the Agile method are:
