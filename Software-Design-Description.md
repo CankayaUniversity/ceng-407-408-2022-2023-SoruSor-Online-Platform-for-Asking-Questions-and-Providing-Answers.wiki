@@ -102,15 +102,28 @@ MongoDB will be hosted on our Database Tier (Model). This is where we will keep 
 
 > HomePage:
 
+When visitors enter a site, they want to see everything on their screen. They don't want to do any scrolling. That's why we decided to make the Homepage be the landing page. The most popular topics will be displayed on the main page so that the visitors can be interested in our website. So the main page is for visitors, not members. The potential user visiting the main page will notice that there are features such as liking and following popular questions and answers and will want to become a member.
+
 > SingUp:
 
 > Category:
 
+On the category page, the user can like and follow the topics she/he likes, and thus the user can see the popular questions and answers of these topics on the homepage.
+
+In other words, it is aimed to facilitate the use of the website for the user.
+
 > Question:
+
+The Questioning Component is one of the most important components. Users can ask a question about a topic they are curious about or in a related category and follow the problem. They can like or rate the answers or block them. It is important not to use forbidden words when asking questions. can view the list. Users who use prohibited words can see the warning of the artificial intelligence integrated into the website from the warnings link.
 
 > Answer :
 
+There is also a special link for users that allows answering questions. In this link, the user can answer any question he wants. It is also an answering component that can be used to give an opinion without a question or to publish an article.
+
+* The directions are intended for convenience and to please every user.
+
    ## 3.3. Diagrams or sketches of the architecture
+
 > Activity Diagram
 
 ![image](https://user-images.githubusercontent.com/93494195/210041663-48b5e593-f011-4ac7-af4c-be2d2cd18966.png)
