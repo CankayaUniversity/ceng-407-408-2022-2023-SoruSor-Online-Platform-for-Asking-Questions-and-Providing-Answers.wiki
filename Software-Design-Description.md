@@ -131,17 +131,30 @@ On this software, there are numerous protocols and standardizations.
 > Answer :
 
  ##   4.2. Interfaces between the components
-> Filter System:
+
+![image](https://user-images.githubusercontent.com/93494195/210610825-5db5dc59-94d5-485b-8c99-2956e32701b2.png)
+
+
+> HomePage:
+
+![image](https://user-images.githubusercontent.com/93494195/210610947-eefd9417-107b-4dc2-92be-64477929c53d.png)
+
+
 
 > SingUp:
 
-> Login:
+![image](https://user-images.githubusercontent.com/93494195/210611094-096403e8-63d1-4447-b406-b2756c737412.png)
 
-> ManageProfile:
 
 > Category:
 
+![image](https://user-images.githubusercontent.com/93494195/210610885-4ceb6f33-f0bc-4553-ab14-db64845e5097.png)
+
+
 > Question:
+
+![image](https://user-images.githubusercontent.com/93494195/210610979-7233064f-bb4b-4491-9a50-51a0b65de544.png)
+
 
 > Answer :
 
