@@ -239,7 +239,8 @@ However, due to last in, first out feature, it is difficult to reach the desired
 
   ##  5.2. Mockups or sketches of the user interface
 
-![image](https://user-images.githubusercontent.com/93494195/210621546-f00a991b-6d10-4e8e-aab9-b16e8beae207.png)
+![image](https://user-images.githubusercontent.com/93494195/210628729-e46264ad-2635-4358-b955-ab257174ba38.png)
+
 
 
 # 6. Implementation
@@ -285,7 +286,8 @@ Testing that corresponds to the guidelines and concepts of agile software develo
 
 The time provided for a certain project phase is known as a sprint. When the sprints are finished, the project is deemed to be finished. Team members may dispute on whether the project's development has been adequate, but at a certain point in the process, no further work will be done on this subject. The project's remaining phases will continue to be developed according to their own timelines.
 
-![image](https://user-images.githubusercontent.com/93494195/210621651-1954b6a1-8f34-4edf-aa17-7caebeae07a3.png)
+![image](https://user-images.githubusercontent.com/93494195/210628782-d285c580-71d0-4280-b919-c509ccaba3bc.png)
+
 
 
 The general concepts of the Agile method are:
