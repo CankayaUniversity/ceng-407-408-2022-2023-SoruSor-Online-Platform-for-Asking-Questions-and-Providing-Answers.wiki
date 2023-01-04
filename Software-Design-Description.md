@@ -84,13 +84,9 @@ On this software, there are numerous protocols and standardizations.
 
   ##  3.2. Detailed description of the components and their interactions
 
-> Filter System:
+> HomePage:
 
 > SingUp:
-
-> Login:
-
-> ManageProfile:
 
 > Category:
 
@@ -116,13 +112,9 @@ On this software, there are numerous protocols and standardizations.
 # 4. Detailed Design
 
 ##    4.1. Detailed design of each component
-> Filter System:
+> HomePage:
 
 > SingUp:
-
-> Login:
-
-> ManageProfile:
 
 > Category:
 
