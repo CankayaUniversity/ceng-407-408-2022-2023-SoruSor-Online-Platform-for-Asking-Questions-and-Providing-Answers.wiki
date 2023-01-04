@@ -154,6 +154,9 @@ On this software, there are numerous protocols and standardizations.
 
 > Answer :
 
+![image](https://user-images.githubusercontent.com/93494195/210620695-1b338890-41ed-4eba-952b-db505c806ff9.png)
+
+
  ##   4.3. Data structures and algorithms used
 
 > Ordered Array:
