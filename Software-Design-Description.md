@@ -151,7 +151,8 @@ MongoDB will be hosted on our Database Tier (Model). This is where we will keep 
 
 > SingUp:
 
-![image](https://user-images.githubusercontent.com/93494195/210611094-096403e8-63d1-4447-b406-b2756c737412.png)
+![image](https://user-images.githubusercontent.com/93494195/210624371-9786787d-cd5f-47a1-bfd7-a9e5dfd523c2.png)
+
 
 
 > Category:
