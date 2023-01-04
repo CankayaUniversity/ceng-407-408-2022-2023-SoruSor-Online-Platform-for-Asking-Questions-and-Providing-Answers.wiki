@@ -86,6 +86,18 @@ On this software, there are numerous protocols and standardizations.
 ![image](https://user-images.githubusercontent.com/93494195/210178546-10ddabb1-45f0-4668-99e6-c3f1828f4fcd.png)
 
 
+It consists of three tiers: client, server, and database.
+Our application's architecture is based on a standard MVC model. Our client tier (View) will be written in Javascript, HTML, and CSS, with the framework ReactJS. The user will interact with this level of the architecture to access the features of our application.
+
+The Business Logic Tier (Controller) will be written in NodeJs and ExpressJS, and it represents the Application Server that will serve as a communication bridge between the Client Tier and the Database Tier. This tier will serve HTML pages to the user's device, accept HTTP requests from the user, and respond appropriately.
+
+MongoDB will be hosted on our Database Tier (Model). This is where we will keep all of the critical data that our application requires to function.
+
+>  Used Technologies
+
+* Back-End Programming : NodeJs for application server, MongoDB for Database
+*  Front-End Programming : Express JS, HTML, CSS, Javascript, ReactJS
+
   ##  3.2. Detailed description of the components and their interactions
 
 > HomePage:
