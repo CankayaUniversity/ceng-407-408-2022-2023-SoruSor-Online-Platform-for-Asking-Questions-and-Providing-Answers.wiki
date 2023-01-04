@@ -75,6 +75,10 @@ On this software, there are numerous protocols and standardizations.
 
   ##  2.3. Constraints and assumptions
 
+> Constraints:
+
+> Assumptions:
+
 # 3. Architecture
 
    ## 3.1. High-level overview of the software architecture
