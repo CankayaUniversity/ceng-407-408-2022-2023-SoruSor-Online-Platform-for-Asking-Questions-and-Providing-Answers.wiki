@@ -244,17 +244,124 @@ A JavaScript execution framework called Node.js is used to create back-end appli
 
   ##  6.3. Development and testing environment
 
-https://www.npmjs.com/package/react-performance-testing
+We employ the following development tools: Node.js software for the backend, Express JS for the frontend, MongoDB for the database, and React for the backend.
+
+After the product demo is made, we intend to evaluate the first version's user experience. In terms of the software, we intend to do performance tests for React, MongoDB, Express.js, and Node.js using their respective test code sequences.
+
 
 # 7. Testing
 
   ##  7.1. Description of the testing strategy
 
+Testing that corresponds to the guidelines and concepts of agile software development is known as "agile testing." Agile testing approach is continuous rather than sequential . Software testing is now the duty of the entire team thanks to Agile and Agile Testing, and quality is no longer simply the tester's job. Testing becomes more proactive and systematic when faulty findings continue to be produced rather than problem identification. It makes reference to Agile tenets. Customer demands and customers are its main priorities. Testing starts, and testing and development are continuously integrated.
+
+The time provided for a certain project phase is known as a sprint. When the sprints are finished, the project is deemed to be finished. Team members may dispute on whether the project's development has been adequate, but at a certain point in the process, no further work will be done on this subject. The project's remaining phases will continue to be developed according to their own timelines.
+
+
+The general concepts of the Agile method are:
+
+• It's critical to please the client.
+
+• Put an emphasis on making software that regularly functions. Delivery must occur as soon as practical.
+
+• Businesspeople and developers should collaborate on the project from beginning to end.
+
+• Motivated individuals should continue working on projects. They should be given the assistance they require as well as a proper atmosphere. To do their duties, they must be secure.
+
+The finest method of informing a team is face-to-face communication.
+
+The main indicator of progress is working software.
+
+Agile methodologies encourage sustainable growth.
+
+• Technical prowess and smart design require constant effort to improve agility.
+
+• It is acknowledged as the art of optimizing unfinished business and that simplicity is crucial.
+
+• The finest designs are typically produced by self-organized teams.
+
+• Consider how the team can be more successful at regular intervals, and modify behavior as necessary.
+
+
    ## 7.2. Description of the different types of tests
 
-  ##  7.3. Test plan and test cases
+Three complementary techniques are mainly used in Agile Testing.
 
-https://www.guru99.com/what-everybody-ought-to-know-about-test-planing.html
+ *Test-Driven Development:It is a strategy made up of a series of five steps. It is really built around the concept of "How can I deliver the requirements before I start developing code?"
+
+-Create one unit test.
+
+-Check the test's functionality.
+
+-create the code and run the test.
+
+-Rework it. (Refactor till the test for the prepared code is passed.)
+
+ *Behavior-Driven Development:It concentrates on making TDD application processes better.
+
+In actuality, it frequently focuses on identifying and addressing the underlying causes of delays and issues. For root cause analysis, the "5 Whys" approach is applied. This principle's central question is "Why?" As the name implies, five times in a row. is to utilize questioning to identify the underlying issue. Going deeper is impossible if the core cause is identified in the third question, and updating the pertinent process or operation is required when going deeper if the underlying cause is not identified in the fifth question.
+
+ *Acceptance Driven Development:The primary goal of this technique is to validate requirements and acceptance criteria. It operates on the principles of open communication, teamwork, and clarity. All stakeholders are involved in defining the acceptance criteria. Acceptance tests are a group of tests that must be completed in order for the program to be deemed complete. It is often executed at the conclusion of the software development cycle.
+
+Before beginning development, commonly accepted acceptability testing is automated. It guarantees that each project participant is aware of the tasks at hand. Automated tests don't have to be conducted only at the end of a project when using the ATDD methodology.
+Making tests that are appropriate is the aim. automatically carries out when code is modified. While it offers an impartial gauge of development, it mostly relies on features and user stories to ascertain complexity.
+
+
+  ##  7.3. Test plan and test cases
+The Agile test plan details the many kinds of tests carried out throughout this cycle, such as the testing environments, infrastructure, and test results. A test plan is created and modified for every release in an agile approach. Typical Agile test plans include:
+
+-Testing new functionality is the test's scope.
+-Testing levels or types based on the complexity of the features
+-Infrastructure Assessment Mitigation or Risk Plan sourcing Load and Performance Test
+-Deliveries and Achievable Goals
+
+The Agile Testing Quadrants
+The agile testing quadrants serve to clarify how agile testing is carried out by dividing the entire process into four quadrants.
+
+*Innovator Quadrant
+
+This quadrant's primary focus is on the internal code quality, and it comprises of test cases that are technology-driven and built to help the team, including
+
+-Unified tests
+-element tests
+
+*Second Agile Quadrant
+
+It includes test cases that are applied to help the team and are driven by business. This quadrant concentrates on the specifications. The type of test carried out during this stage is
+
+-testing of probable situation and workflow examples
+-User experience testing using prototypes
+-testing in pairs
+
+*Third Agile Quadrant
+
+The comments from this quadrant is sent to quadrants one and two. Automation testing may be carried out using the test cases as a foundation. Numerous iteration reviews are conducted in this quadrant, which increases consumer confidence in the product. Testing conducted in this region is
+
+-Usability Evaluation
+
+-Investigative Testing
+
+-customer testing in pairs
+
+-Testing in groups
+
+-testing for user acceptability
+
+*Fourth Agile Quadrant
+
+Performance, security, stability, and other non-functional criteria are the main focus of this quadrant. The application is designed to offer the intended value and non-functional aspects with the aid of this quadrant.
+
+-tests that aren't functional, like stress and performance tests
+
+-security examinations with regard to hacking and authentication
+
+-testing of the infrastructure
+
+-testing data migration
+
+-Scalability evaluation
+
+-a load test
 
 
 # 8. Maintenance
@@ -272,10 +379,23 @@ https://www.guru99.com/what-everybody-ought-to-know-about-test-planing.html
 * If a bug is reported to the system by the user, our goal is to resolve this issue within 24 hours.
 
 * In addition, we aim to have a system that receives requests and recommendations from users other than bugs, collects them on a weekly basis and turns them into a report.
-
+  ##  8.2. Description of the process for tracking and fixing bugs
 
 # 9. Conclusion
 
   ##  9.1. Summary of the design
 
+In this document, the details of the project “SoruSor” were given.
+
+This project is useful and helpful since a great way to find out what others in your industry are thinking, gives you an up-to-date summary of the most recent changes in your industry. Finally, you may use the Question Database on SoruSor to identify the greatest questions to pose to your customers or clients.
+
+As previously indicated, SoruSor’s primary-targeted feature incorporates a system that makes use of artificial intelligence and machine learning to ensure that no inappropriate or violent statements are uttered. This protects users from dangerous material and ensures that they won't experience any unwanted impacts. 
+
+When questions and answers are transmitted to the server for this project, a filtering mechanism is used to examine each one, look for inappropriate words and phrases, and remove them from the site. Spam filters use a range of criteria and standards to evaluate pre-written assertions. For instance, spam filters scan your headlines and sentence content for words like profanity and insults.
+
    ## 9.2. Open issues and future work
+There could be some issues regarding the filtering AI System. These are mainly about its speed, when users reach to the website and ask their questions, the filtering system must rapidly analyze and detect the possible problems regarding the user’s question. With some thinking/designing processes, these problems could be handled.
+
+SoruSor can be improved in the future work, the AI system can be fastened. UI improvements can be done with the evolution of the user interface / user experience technology. It can be modernized over time. A hashtag system can be added.
+
+
