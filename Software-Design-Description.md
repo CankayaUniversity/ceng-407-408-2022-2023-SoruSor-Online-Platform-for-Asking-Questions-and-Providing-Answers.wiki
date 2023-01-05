@@ -199,11 +199,25 @@ Registration will be completed with the Sign Up button.
 
 * Design  Class Hıerarcy:
 
+It is one of the sub-pages of the main page. This page can be accessed with the search and visit link on the main page.
+
 * Processing Detail:
+
+Categories that may be relevant to the user at the moment are shown on the category page, and rating and following features are shown under each category. If the user wants to access other categories, a separate link is given for this.
 
 * Restrictions/Limitations:
 
+This page can be used by both users and visitors. However, only users can use the like and follow feature.
+
 * Processing Detail For Each Operation:
+
+Follow Button
+
+With this button, the user can follow that category and receive notifications.
+
+Rating:
+
+Users will be able to rate 1 to 5 under each topic.
 
 > Question:
 
