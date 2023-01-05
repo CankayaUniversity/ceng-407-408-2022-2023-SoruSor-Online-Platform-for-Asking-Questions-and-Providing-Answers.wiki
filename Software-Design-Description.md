@@ -36,6 +36,17 @@ HTML stands for HyperText Markup Language. Markup language is used to create the
 
    ## 2.1. Functional requirements
 
+Answer a Question: Users can have the option to answer the asked questions by firstly viewing them. They can give their opinions/feedbacks.
+
+Users should have an option to view related questions, manage their profiles, edit their profiles, passwords.
+
+In the registration/login page, system should allow users to access page, register or login to their registered accounts.
+
+The system should let users to share post via another app, share their questions, and select a category.
+
+Only system admins have the right to access database.
+
+
   ##  2.2. Non-functional requirements
 
 > Performance
