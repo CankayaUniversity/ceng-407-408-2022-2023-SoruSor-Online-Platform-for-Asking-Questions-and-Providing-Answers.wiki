@@ -14,7 +14,7 @@ Welcome to the ceng-407-408-2022-2023-SoruSor-Online-Platform-for-Asking-Questio
 * [Project Web Page](https://mertalkin3344.wixsite.com/sorusor)
 
 # Project Report
-* [Project Report](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-SoruSor-Online-Platform-for-Asking-Questions-and-Providing-Answers/files/10355695/Project_Report_CENG_407-1.pdf)
+* [Project Report](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-SoruSor-Online-Platform-for-Asking-Questions-and-Providing-Answers/files/10355801/Project_Report_CENG_407-3.pdf)
 
 
 
