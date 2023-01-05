@@ -77,6 +77,20 @@ On this software, there are numerous protocols and standardizations.
 
 > Constraints:
 
+* Language:The open source development platform of nodejs, that is, javascript, used in the business logic layer will be used.
+
+* Framework:Panning to use React JS and Express JS for the project's framework.
+
+* Database:It is planned to use the mongo database, which can easily handle the heavy traffic flow.
+
+* Timescales:SoruSor project is assumed to be ready for use in about 11 weeks.
+
+* Testing:It is planned to use Agile Test Quadrants methods.
+
+* Bug Fixing:Visual Studio compiles code to catch and resolve project and compiler errors, and run-time and run code to find dynamic errors, assuming bug fixes.
+
+* New Feature Requests:Latest versions of all code software tools used in Mern Stack will be used. Popular effects, animations and templates etc. will be used to get a dynamic website look. is planned to be used.
+
 > Assumptions:
 
 # 3. Architecture
