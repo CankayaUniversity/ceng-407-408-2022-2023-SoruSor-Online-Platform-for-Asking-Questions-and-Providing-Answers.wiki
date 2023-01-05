@@ -231,21 +231,56 @@ Users will be able to rate 1 to 5 under each topic.
 
 * Design  Class Hıerarcy:
 
+ It is one of the sub-pages of the main page. This page can be accessed with theAdd a Question link on the main page.
+
 * Processing Detail:
+
+On this page, users can ask questions on any subject they want and upload photos or videos related to the question. The website specific to this page displays a warning message about banned words.
 
 * Restrictions/Limitations:
 
+ Only users can add a question.
+
 * Processing Detail For Each Operation:
+Add a Question:
+
+In the given field, the user must write her/his question.
+
+Ask Button:
+
+With this button, the user can publish her/his question.
+
+Add Video or Photo:
+
+In this section, the user related to the question can upload photos or videos. However, this section is checked against abuse by our artificial intelligence.
+
+Forbidden Words Link:
+
+In this link, the user can look at the list of prohibited words, warnings and rules of the website.
 
 > Answer :
 
 * Design  Class Hıerarcy:
 
+ It is one of the sub-pages of the main page. This page can be accessed with Answer a Question  link on the main page.
+
 * Processing Detail:
+
+On this page, users can reply to any topic they want or publish a topicless answer (a post, an idea, a news, etc.).
 
 * Restrictions/Limitations:
 
+Only users can answer a question.
+
 * Processing Detail For Each Operation:
+
+Answer a Question:
+
+In the given field, the user must write her/his answer.
+
+Answer Button:
+
+With this button, the user can publish her/his answer.
 
  ##   4.2. Interfaces between the components
 
