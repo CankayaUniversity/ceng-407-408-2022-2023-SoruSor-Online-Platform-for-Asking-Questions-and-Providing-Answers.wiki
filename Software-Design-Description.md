@@ -429,7 +429,7 @@ Performance, security, stability, and other non-functional criteria are the main
 * If a bug is reported to the system by the user, our goal is to resolve this issue within 24 hours.
 
 * In addition, we aim to have a system that receives requests and recommendations from users other than bugs, collects them on a weekly basis and turns them into a report.
-  ##  8.2. Description of the process for tracking and fixing bugs
+ 
 
 # 9. Conclusion
 
