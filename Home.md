@@ -8,7 +8,7 @@ Welcome to the ceng-407-408-2022-2023-SoruSor-Online-Platform-for-Asking-Questio
 * [İrem AKGÜL](https://github.com/iremakgul)         201911400
 
 # Contents
-* [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-SoruSor-Online-Platform-for-Asking-Questions-and-Providing-Answers/wiki/Project-Work-Plan)
+
 
 # Project Report
 * [Project Report](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-SoruSor-Online-Platform-for-Asking-Questions-and-Providing-Answers/files/10355801/Project_Report_CENG_407-3.pdf)
@@ -18,6 +18,9 @@ Welcome to the ceng-407-408-2022-2023-SoruSor-Online-Platform-for-Asking-Questio
 
 # Literature Review
 * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-SoruSor-Online-Platform-for-Asking-Questions-and-Providing-Answers/wiki/Literature-Review)
+
+# Project Work Plan
+* [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-SoruSor-Online-Platform-for-Asking-Questions-and-Providing-Answers/wiki/Project-Work-Plan)
 
 # Software Design Description
 * [Software Design Description](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-SoruSor-Online-Platform-for-Asking-Questions-and-Providing-Answers/wiki/Software-Design-Description)
