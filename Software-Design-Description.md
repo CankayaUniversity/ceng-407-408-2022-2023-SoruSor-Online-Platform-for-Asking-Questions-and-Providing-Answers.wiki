@@ -79,7 +79,7 @@ On this software, there are numerous protocols and standardizations.
 
 * Language:The open source development platform of nodejs, that is, javascript, used in the business logic layer will be used.
 
-* Framework:Panning to use React JS and Express JS for the project's framework.
+* Framework:Planning to use React JS and Express JS for the project's framework.
 
 * Database:It is planned to use the mongo database, which can easily handle the heavy traffic flow.
 
