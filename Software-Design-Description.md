@@ -75,7 +75,6 @@ On this software, there are numerous protocols and standardizations.
 
   ##  2.3. Constraints and assumptions
 
-> Constraints:
 
 * Language:The open source development platform of nodejs, that is, javascript, used in the business logic layer will be used.
 
@@ -91,7 +90,7 @@ On this software, there are numerous protocols and standardizations.
 
 * New Feature Requests:Latest versions of all code software tools used in Mern Stack will be used. Popular effects, animations and templates etc. will be used to get a dynamic website look. is planned to be used.
 
-> Assumptions:
+
 
 # 3. Architecture
 
