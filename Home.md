@@ -16,6 +16,16 @@ Welcome to the ceng-407-408-2022-2023-SoruSor-Online-Platform-for-Asking-Questio
 # Project Report
 * [Project Report](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-SoruSor-Online-Platform-for-Asking-Questions-and-Providing-Answers/files/10355801/Project_Report_CENG_407-3.pdf)
 
+# Literature Review
+* [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-SoruSor-Online-Platform-for-Asking-Questions-and-Providing-Answers/wiki/Literature-Review)
+
+# Software Design Description
+* [Software Design Description](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-SoruSor-Online-Platform-for-Asking-Questions-and-Providing-Answers/wiki/Software-Design-Description)
+
+# Software Requirement Specification
+* [[Software Requirement Specification](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-SoruSor-Online-Platform-for-Asking-Questions-and-Providing-Answers/wiki/Software-Requirement-Specification)
+
+
 
 
 
