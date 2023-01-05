@@ -145,6 +145,31 @@ There is also a special link for users that allows answering questions. In this 
 
 ##    4.1. Detailed design of each component
 > HomePage:
+* Design  Class Hıerarcy:
+
+          The home page is the first and foremost page of the design class. The other pages are subsets of this page.
+
+* Processing Detail:
+
+          The home page should be interesting to visitors as defined above, and the home page will show popular topics. The homepage directs users and visitors to popular topics.
+
+* Restrictions/Limitations:
+
+         Only users can read, follow and rate popular topics here.
+
+* Processing Detail For Each Operation:
+
+      Learn More:
+
+       By clicking the learn more link under popular topics, the visitor and user will be able to see the answers and questions to the topic, as well as the relevant categories.
+
+     Follow:
+
+       Only users will be able to follow by clicking the follow button under each topic and thus receive notifications about that topic.
+
+     Rating:
+
+        Only users will be able to rate 1 to 5 under each topic.
 
 > SingUp:
 
