@@ -163,13 +163,21 @@ Learn More:
 
 By clicking the learn more link under popular topics, the visitor and user will be able to see the answers and questions to the topic, as well as the relevant categories.
 
-Follow:
+Follow Button:
 
 Only users will be able to follow by clicking the follow button under each topic and thus receive notifications about that topic.
 
 Rating:
 
 Only users will be able to rate 1 to 5 under each topic.
+
+Ask a Question  Button:
+
+With this button, the user can go to the related question page.
+
+Answer Button:
+
+With this button, the user can go to the related answer page.
 
 > SingUp:
 
