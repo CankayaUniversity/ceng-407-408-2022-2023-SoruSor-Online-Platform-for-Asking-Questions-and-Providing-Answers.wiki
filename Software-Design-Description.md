@@ -173,11 +173,43 @@ Only users will be able to rate 1 to 5 under each topic.
 
 > SingUp:
 
+* Design  Class Hıerarcy:
+
+* Processing Detail:
+
+* Restrictions/Limitations:
+
+* Processing Detail For Each Operation:
+
 > Category:
+
+* Design  Class Hıerarcy:
+
+* Processing Detail:
+
+* Restrictions/Limitations:
+
+* Processing Detail For Each Operation:
 
 > Question:
 
+* Design  Class Hıerarcy:
+
+* Processing Detail:
+
+* Restrictions/Limitations:
+
+* Processing Detail For Each Operation:
+
 > Answer :
+
+* Design  Class Hıerarcy:
+
+* Processing Detail:
+
+* Restrictions/Limitations:
+
+* Processing Detail For Each Operation:
 
  ##   4.2. Interfaces between the components
 
