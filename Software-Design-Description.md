@@ -175,17 +175,6 @@ Only users will be able to rate 1 to 5 under each topic.
 
 * Design  Class Hıerarcy:
 
-
-* Processing Detail:
-
-* Restrictions/Limitations:
-
-* Processing Detail For Each Operation:
-
-> Category:
-
-* Design  Class Hıerarcy:
-
 The sign up page in the links created above is one of the subpages of the home page.
 
 * Processing Detail:
@@ -205,6 +194,16 @@ They must be filled by the visitor. Filling in each information will be mandator
 SingUp Button
 
 Registration will be completed with the Sign Up button.
+
+> Category:
+
+* Design  Class Hıerarcy:
+
+* Processing Detail:
+
+* Restrictions/Limitations:
+
+* Processing Detail For Each Operation:
 
 > Question:
 
