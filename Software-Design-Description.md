@@ -153,7 +153,8 @@ There is also a special link for users that allows answering questions. In this 
 
 > Activity Diagram
 
-![image](https://user-images.githubusercontent.com/93494195/210041663-48b5e593-f011-4ac7-af4c-be2d2cd18966.png)
+![image](https://user-images.githubusercontent.com/93494195/210980754-927578e8-d526-44e5-a801-33d6c7842d0b.png)
+
 
 
 
