@@ -797,12 +797,12 @@ Mostly, the students who want to reach the right information and there will be p
 There are two types of users who are also actors, such as the person asking the question and the person answering the question.
 
 Person who is asking the question:
-*  Can register to the system or log in to the system if you have an account.
+*  Can register to the system or log in to the system if the user have an account.
 *  Can browse the questions asked and their answers 
 *  Can see the list of unanswered questions.
 *  Can customize homepage flow.
 *  There are suggestions and customizations that will allow users to spend more time on the platform.
-*  Can like answers.
+*  Can like or dislike answers.
 *  Can see questions and answers from all over the world.
 *  Seeing and accessing harmful content is prevented.
 
@@ -811,7 +811,7 @@ Person who is answering  the question:
 * Can browse the questions asked and their answers.
 * Can see the list of unanswered questions.
 * Can customize homepage flow.
-* Can like answers.
+* Can like or dislike answers.
 * Can answer questions matching his field as an expert.
 * Can give an opinion to the questions of users who do not want objective information.
 
@@ -822,7 +822,7 @@ Person who is answering  the question:
 
 ###  User Interfaces
 
-• Back-end Software: Microsoft SQL, Node.js
+• Back-end Software: Mongo DB, Node.js
 
 • Front-end Software: React JS ,HTML,CSS,Javascript
 
