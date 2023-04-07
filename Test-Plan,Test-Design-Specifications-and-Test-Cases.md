@@ -14,33 +14,29 @@
 
 ## 2.2. Add User(AU)
 
-# 3. FEATURES NOT TO BE TESTED
 
+# 3. ITEM PASS/FAIL CRITERIA
 
-# 4. ITEM PASS/FAIL CRITERIA
+## 3.1. Exit Criteria
 
-## 4.1. Exit Criteria
+# 4. REFERENCES
 
-# 5. REFERENCES
+# 5. TEST DESIGN SPECIFICATIONS
 
-# 6. Summer Training Information System
+## 5.1. Login(LG)
 
-# 7. TEST DESIGN SPECIFICATIONS
+### 5.1.1. Sub features to be tested.
 
-## 7.1. Login(LG)
+### 5.1.2. Test Cases
 
-### 7.1.1. Sub features to be tested.
+## 5.2. Add User(AU)
 
-### 7.1.2. Test Cases
+### 5.2.1. Subfeatures to be tested
 
-## 7.2. Add User(AU)
+### 5.2.2. Test Cases
 
-### 7.2.1. Subfeatures to be tested
+# 6. Detailed Test Cases
 
-### 7.2.2. Test Cases
+## 6.1. LG.AD.01
 
-# 8. Detailed Test Cases
-
-## 8.1. LG.AD.01
-
-## 8.2. LG.AD.02
+## 6.2. LG.AD.02
