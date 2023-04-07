@@ -23,22 +23,24 @@
 
 # 5. REFERENCES
 
-# 6. TEST DESIGN SPECIFICATIONS
+# 6. Summer Training Information System
 
-## 6.1. Login(LG)
+# 7. TEST DESIGN SPECIFICATIONS
 
-### 6.1.1. Sub features to be tested.
+## 7.1. Login(LG)
 
-### 6.1.2. Test Cases
+### 7.1.1. Sub features to be tested.
 
-## 6.2. Add User(AU)
+### 7.1.2. Test Cases
 
-### 6.2.1. Subfeatures to be tested
+## 7.2. Add User(AU)
 
-### 6.2.2. Test Cases
+### 7.2.1. Subfeatures to be tested
 
-# 7. Detailed Test Cases
+### 7.2.2. Test Cases
 
-## 7.1. LG.AD.01
+# 8. Detailed Test Cases
 
-## 7.2. LG.AD.02
+## 8.1. LG.AD.01
+
+## 8.2. LG.AD.02
