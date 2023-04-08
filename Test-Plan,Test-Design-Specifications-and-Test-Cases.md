@@ -3036,4 +3036,25 @@ ASQM.AAB.01 | - | H | Select ‘Add   Answer’ button. After selecting, answer 
 
 </html>
 
+# 7.	Detailed Test Cases
+## 7.1 	UI.HB.01
+## 7.2 	UI.CB.01
+## 7.3 UI.AQB.01
+## 7.4 UI.AB.01
+## 7.5 UI.TK.01
+## 7.6 UI.HC.01
+## 7.7 UI.NB.01
+## 7.8 UI.PB.01
+## 7.9 UI.QL.01
+## 7.10 AQM.IL.01
+## 7.11 AQM.AQB.01
+## 7.12 AQM.CB.01
+## 7.13 AQM.QTB.01
+## 7.14 ASQM.IL.01
+## 7.15 ASQM.Q.01
+## 7.16 ASQM.CB.01
+## 7.17 ASQM.AAB.01
+
+
+
 
