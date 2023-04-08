@@ -50,6 +50,18 @@ The filtering system could not be predicted and tested because it has not yet be
 
 # 6. TEST DESIGN SPECIFICATIONS
 
+## 6.1.User Interface (UI) 
+## 6.2. Home button (UI.HB)
+## 6.3.	Communities Button(UI.CB)
+## 6.4.	Add Question Button(UI.AQB)
+## 6.5.	Answer Button(UI.AB)
+## 6.6.	TimeKeeper(UI.TK
+## 6.7.	Hot Communities(UI.HC)
+## 6.8.	Notification Button(UI.NB)
+## 6.9.	Profile Button(UI.PB)
+## 6.10.	Question List(UI.QL)
+
+
 ## 6.1. Login(LG)
 
 ### 6.1.1. Sub features to be tested.
