@@ -790,11 +790,13 @@ The filtering system could not be predicted and tested because it has not yet be
 ## 4.1. Exit Criteria
 
 •	100% of the test cases are executed
+
 •	All High and Medium Priority test cases passed
 
 # 5. REFERENCES
 
 •       Software Requirement  Description(SRS)
+
 •       Software Design Description(SDD)
 
 
