@@ -792,13 +792,6 @@ Priority | High.
 Estimated   Time Needed | 5 Minutes
 Dependency | Add User test   cases should pass
 Setup | An admin user   should be created.
-Procedure | [A01]   Go to login page.
-[A02]   Enter a valid admin user id.
-[A03]   Enter the valid password for this user
-[A04]   Click on the “Login” button.
-[V01]   Observe that the login is successful and the admin page appears
--
-Cleanup | Logout
 
 
 
@@ -806,6 +799,7 @@ Cleanup | Logout
 </body>
 
 </html>
+
 
 
 ## 7.2. LG.AD.02
