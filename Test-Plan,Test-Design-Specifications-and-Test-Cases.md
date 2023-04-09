@@ -721,7 +721,12 @@ Version No | Description of Changes | Date
 
 ## 1.2. Overview
 
+The use case of SoruSor’s system users which had been determined in SRS document will be tested.
+
 ## 1.3. Scope
+
+  In this paper, the test strategy for use cases, test cases, and design elements are briefly explained.
+
 
 ## 1.4. Terminology
 
