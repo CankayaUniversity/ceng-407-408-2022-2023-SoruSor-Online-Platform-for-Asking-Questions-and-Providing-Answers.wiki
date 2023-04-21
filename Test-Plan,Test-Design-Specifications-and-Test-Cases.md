@@ -3760,22 +3760,55 @@ ASQM.AAB.01 | - | H | Select ‘Add   Answer’ button. After selecting, answer 
 
 # 7.	Detailed Test Cases
 ## 7.1 	UI.HB.01
+![](https://user-images.githubusercontent.com/76431402/233669102-e6f427b4-4ba3-4445-803e-ce900ac46277.png)
+
 ## 7.2 	UI.CB.01
+![resim](https://user-images.githubusercontent.com/76431402/233669238-f6796c34-807a-4459-9870-ea29ad3c2779.png)
+
 ## 7.3 UI.AQB.01
+![resim](https://user-images.githubusercontent.com/76431402/233669364-a1b5c1bd-7363-47b3-98c0-b8933f46b19d.png)
+
 ## 7.4 UI.AB.01
+![resim](https://user-images.githubusercontent.com/76431402/233669431-7ec591f9-a81d-43f0-a285-b95584af5adf.png)
+
 ## 7.5 UI.TK.01
+![resim](https://user-images.githubusercontent.com/76431402/233669547-ace4c538-7354-4950-b2de-454784b1b7f3.png)
+
 ## 7.6 UI.HC.01
+![resim](https://user-images.githubusercontent.com/76431402/233669657-c9cf39cb-e574-4189-94ef-a78b38a7b61b.png)
+
 ## 7.7 UI.NB.01
+![resim](https://user-images.githubusercontent.com/76431402/233669739-c0b6df36-1079-49d5-b240-3c6e038721b6.png)
+
 ## 7.8 UI.PB.01
+![resim](https://user-images.githubusercontent.com/76431402/233669802-bf8ded1b-caf1-474f-9c32-e3e07bad6dd6.png)
+
 ## 7.9 UI.QL.01
+![resim](https://user-images.githubusercontent.com/76431402/233669880-b23a615c-7cc7-42b9-afd8-22a78a9d5d7d.png)
+
 ## 7.10 AQM.IL.01
+![resim](https://user-images.githubusercontent.com/76431402/233669960-aad2851d-4cac-4ec9-a0c8-aabee25beecd.png)
+
 ## 7.11 AQM.AQB.01
+![resim](https://user-images.githubusercontent.com/76431402/233670039-1e4a62a2-71c4-4220-8192-9659cfb7b1e8.png)
+
 ## 7.12 AQM.CB.01
+![resim](https://user-images.githubusercontent.com/76431402/233670123-dc4d56ae-35c1-4d30-9b94-ff0587dd9f40.png)
+
 ## 7.13 AQM.QTB.01
+![resim](https://user-images.githubusercontent.com/76431402/233670602-727119e9-50bd-4e02-8332-7d50036e4389.png)
+
 ## 7.14 ASQM.IL.01
+![resim](https://user-images.githubusercontent.com/76431402/233670709-36fe51b3-639b-4970-9e2b-e4895d21497b.png)
+
 ## 7.15 ASQM.Q.01
+![resim](https://user-images.githubusercontent.com/76431402/233670932-586fc517-1975-4f38-9ca9-aaedead3b8b4.png)
+
 ## 7.16 ASQM.CB.01
+![resim](https://user-images.githubusercontent.com/76431402/233671046-d15f45fa-491e-4e12-85b6-bbdbf79c1714.png)
+
 ## 7.17 ASQM.AAB.01
+![resim](https://user-images.githubusercontent.com/76431402/233671123-1104a012-68ad-4a5d-9b9d-0171aedfd95d.png)
 
 
 
