@@ -24,13 +24,16 @@ Welcome to the ceng-407-408-2022-2023-SoruSor-Online-Platform-for-Asking-Questio
 * [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-SoruSor-Online-Platform-for-Asking-Questions-and-Providing-Answers/wiki/Project-Work-Plan)
 
 # Project Presentation
-*[Project Presentation](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-SoruSor-Online-Platform-for-Asking-Questions-and-Providing-Answers/files/10469407/SoruSor-Presentation.pptx)
+* [Project Presentation](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-SoruSor-Online-Platform-for-Asking-Questions-and-Providing-Answers/files/10469407/SoruSor-Presentation.pptx)
 
 # Software Design Description
 * [Software Design Description](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-SoruSor-Online-Platform-for-Asking-Questions-and-Providing-Answers/wiki/Software-Design-Description)
 
 # Software Requirement Specification
 * [Software Requirement Specification](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-SoruSor-Online-Platform-for-Asking-Questions-and-Providing-Answers/wiki/Software-Requirement-Specification)
+
+# Project Test Plan
+* [Project Test Plan](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-SoruSor-Online-Platform-for-Asking-Questions-and-Providing-Answers/wiki/Test-Plan,Test-Design-Specifications-and-Test-Cases)
 
 
 
