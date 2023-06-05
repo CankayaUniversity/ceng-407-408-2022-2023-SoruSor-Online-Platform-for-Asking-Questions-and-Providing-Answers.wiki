@@ -56,3 +56,13 @@ For further assistance or technical support, please refer to the system provider
 We hope that the SoruSor Platform will contribute to the development of a welcoming atmosphere for all users on your question-and-answer forums.
 
 ### Final Product
+####  Login&Register Page
+![resim](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-SoruSor-Online-Platform-for-Asking-Questions-and-Providing-Answers/assets/76431402/2ef14e01-5a89-49a7-be2c-7a281c561183)
+####  Home Page 
+![resim](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-SoruSor-Online-Platform-for-Asking-Questions-and-Providing-Answers/assets/76431402/a49dbf5e-33ed-439a-afe1-b7cc2a9bfa1d)
+
+####  Add Question
+![resim](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-SoruSor-Online-Platform-for-Asking-Questions-and-Providing-Answers/assets/76431402/a9642c1a-e73f-4c43-8ac8-800e33cf7c68)
+
+####  Add Answer
+![resim](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-SoruSor-Online-Platform-for-Asking-Questions-and-Providing-Answers/assets/76431402/39e47959-07e2-4b94-bf1d-d23254a229c7)
