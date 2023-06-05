@@ -54,3 +54,5 @@ Remember that the SoruSor Platform is a tool to assist in maintaining a polite a
 For further assistance or technical support, please refer to the system provider's documentation or contact their support team.
 
 We hope that the SoruSor Platform will contribute to the development of a welcoming atmosphere for all users on your question-and-answer forums.
+
+### Final Product
