@@ -37,6 +37,8 @@ Welcome to the ceng-407-408-2022-2023-SoruSor-Online-Platform-for-Asking-Questio
 # Project Test Plan
 * [Project Test Plan](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-SoruSor-Online-Platform-for-Asking-Questions-and-Providing-Answers/wiki/Test-Plan,Test-Design-Specifications-and-Test-Cases)
 
+# Project Demo Video
+* [Project Demo Video](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-SoruSor-Online-Platform-for-Asking-Questions-and-Providing-Answers/wiki/Project-Demo-Video)
 
 
 
